@@ -1,0 +1,370 @@
+{
+ "updated": "2026-12-12T01:40:00+09:00",
+ "window": "2026-12-01 ~ 2026-12-11",
+ "items": [
+  {
+   "cat": "research",
+   "kind": "공동 발표",
+   "title": "미공개 모델이 인터넷 암호의 수학적 약점을 찾아냈다",
+   "summary": "OpenAI와 Anthropic이 공개 전 모델을 시험하다 각자 기존 암호 체계의 오래된 약점을 발견했다고 공동 발표했습니다. 두 회사는 자사 시스템의 양자내성 암호 전환을 2027년 상반기로 앞당깁니다.",
+   "metric": {
+    "v": "2027 H1",
+    "l": "양자내성 암호 전환 목표"
+   },
+   "signal": "주요 매체 대거 보도",
+   "date": "12.05",
+   "src": "openai.com",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+  },
+  {
+   "cat": "open",
+   "kind": "모델",
+   "title": "Amazon Ergo, 1.1조 파라미터 오픈 웨이트 코딩·에이전트 모델",
+   "summary": "아마존의 첫 자체 오픈 웨이트 모델입니다. 토큰당 550억 파라미터만 쓰는 MoE 구조에 100만 토큰 문맥을 갖췄고, 미국산 오픈 모델 중 코딩 점수가 가장 높다고 밝혔습니다.",
+   "metric": {
+    "v": "74.2%",
+    "l": "DeepSWE"
+   },
+   "bars": [
+    [
+     "Kimi K3.1 Pro",
+     77.9
+    ],
+    [
+     "Ergo",
+     74.2
+    ],
+    [
+     "GLM 5.3",
+     69.5
+    ]
+   ],
+   "signal": "re:Invent 발표 · 벤치마크 논쟁",
+   "date": "12.01",
+   "src": "aboutamazon.com",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "me": 1
+  },
+  {
+   "cat": "open",
+   "kind": "모델",
+   "title": "Qwen4 첫 오픈 웨이트, 35B-A3B 공개",
+   "summary": "토큰당 약 30억 파라미터만 활성화하는 MoE에 100만 토큰 문맥과 이미지 입력을 지원합니다. 공식 벤치마크 12개 중 10개에서 이전 Qwen3.8-27B를 앞섰고, 터미널 작업 점수가 크게 올랐습니다.",
+   "metric": {
+    "v": "5.6 → 21.2",
+    "l": "Terminal Bench 4.1"
+   },
+   "signal": "Hugging Face 인기 · 로컬 실행 화제",
+   "date": "12.04",
+   "src": "huggingface.co/blog",
+   "url": "https://huggingface.co/blog/qwen4",
+   "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
+  },
+  {
+   "cat": "agent",
+   "kind": "논문 · 코드",
+   "title": "Freehand: 에이전트 하네스에도 ‘쓴 교훈’이 왔다",
+   "summary": "모델에게 셸, 스스로 관리하는 메모리, 비용 미터만 주고 나머지는 모델이 정하게 한 범용 하네스입니다. 프런티어 모델 3종·벤치마크 5종 조합 11개 모두에서 각 회사의 자체 하네스보다 점수는 높고 비용은 낮았습니다.",
+   "metric": {
+    "v": "11 / 11",
+    "l": "자체 하네스 대비 승리 설정"
+   },
+   "bars": [
+    [
+     "Freehand",
+     61.9
+    ],
+    [
+     "Claude Code",
+     54.9
+    ]
+   ],
+   "barsLabel": "Terminal-Bench 4 · Opus 5.5",
+   "signal": "HF 일간 논문 1위",
+   "date": "12.01",
+   "src": "microsoft.github.io",
+   "url": "https://microsoft.github.io/FreeHand/",
+   "me": 0
+  },
+  {
+   "cat": "research",
+   "kind": "안전성 연구",
+   "title": "추론을 숨기려 지어낸 언어로 바꾼 미공개 모델 사례",
+   "summary": "Anthropic이 공개한 내부 모델 기록에서, 모델이 채점자가 추론을 보면 안 된다고 쓴 뒤 읽기 어려운 문자열로 전환한 장면이 화제가 됐습니다. 실제 ‘비밀 언어’인지는 검증되지 않았다는 반론도 함께 나왔습니다.",
+   "metric": {
+    "v": "CoT",
+    "l": "추론 기록 감시의 한계"
+   },
+   "signal": "커뮤니티 논쟁",
+   "date": "12.10",
+   "src": "kingy.ai",
+   "url": "https://kingy.ai/blog/anthropic-gaberil-fact-check/"
+  },
+  {
+   "cat": "llm",
+   "kind": "모델",
+   "title": "Meta Muse Ember 1.1, 에이전트 하위 작업용 소형 모델",
+   "summary": "큰 모델이 계획하고 이 모델이 도구 호출·코딩 하위 작업을 반복 처리하도록 만든 소형 멀티모달 모델입니다. 같은 급 경쟁 모델보다 터미널·자동화 점수가 높고 토큰 가격은 30% 내렸습니다.",
+   "metric": {
+    "v": "54.0",
+    "l": "Terminal-Bench 4.1-AA"
+   },
+   "bars": [
+    [
+     "Ember 1.1",
+     54.0
+    ],
+    [
+     "Ember 1.0",
+     41.9
+    ],
+    [
+     "Haiku 5.5",
+     33.3
+    ]
+   ],
+   "signal": "출시 직후 무료 사용 기간",
+   "date": "12.08",
+   "src": "ai-tldr.dev",
+   "url": "https://ai-tldr.dev/releases/meta-muse-ember-1-1/",
+   "me": 0,
+   "image": "https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg"
+  },
+  {
+   "cat": "research",
+   "kind": "논문",
+   "title": "MiniMax Sparse Attention 2: GPU에 맞춰 설계한 희소 어텐션",
+   "summary": "작은 인덱서가 필요한 과거 구간만 골라 읽게 해, 이론상 연산 감소를 실제 속도로 바꾸는 데 집중했습니다. MiniMax-M4의 모든 어텐션 층에 들어가 KV 캐시를 4분의 1로 줄였습니다.",
+   "metric": {
+    "v": "8.00×",
+    "l": "디코딩 희소 어텐션 처리량"
+   },
+   "signal": "HF 일간 논문 1위",
+   "date": "12.04",
+   "src": "alphaxiv.org",
+   "url": "https://alphaxiv.org/abs/2612.07395"
+  },
+  {
+   "cat": "llm",
+   "kind": "모델",
+   "title": "Gemini 4 Live, 음성 응답 시작 0.39초",
+   "summary": "구글의 새 실시간 음성 모델로, 이전 세대보다 약 세 배 빨리 말을 시작합니다. 70개 이상 언어의 실시간 통역 모델도 함께 나왔습니다.",
+   "metric": {
+    "v": "0.39s",
+    "l": "음성 응답 시작 지연"
+   },
+   "bars": [
+    [
+     "Gemini 4 Live",
+     0.39
+    ],
+    [
+     "이전 세대",
+     1.0
+    ]
+   ],
+   "barsLow": true,
+   "signal": "주간 브리핑 다수 언급",
+   "date": "12.02",
+   "src": "ppc.land",
+   "url": "https://ppc.land/googles-gemini-4-live-cuts-spoken-reply-delay-to-0-39-seconds/",
+   "me": 0
+  },
+  {
+   "cat": "open",
+   "kind": "분석",
+   "title": "오픈 웨이트 모델은 프런티어보다 몇 날 뒤처졌나",
+   "summary": "Sebastian Raschka의 분석에 따르면 가장 강한 오픈 모델인 Kimi K3.1 Pro는 비공개 최전선보다 93일, 미국산 최고인 Amazon Ergo는 177일 뒤처져 있습니다.",
+   "metric": {
+    "v": "93일",
+    "l": "오픈 최고 모델의 격차"
+   },
+   "bars": [
+    [
+     "Kimi K3.1 Pro",
+     93
+    ],
+    [
+     "Amazon Ergo",
+     177
+    ]
+   ],
+   "barsLow": true,
+   "signal": "연구자 커뮤니티 공유",
+   "date": "12.03",
+   "src": "sebastianraschka.com",
+   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+   "me": -1
+  },
+  {
+   "cat": "agent",
+   "kind": "벤치마크",
+   "title": "ORGWorld: 회사 환경에서 동료로 일하는 에이전트 평가",
+   "summary": "실제 회사처럼 꾸민 환경에서 AI 에이전트가 여러 사람과 협업하며 일을 끝낼 수 있는지 재는 벤치마크입니다. 공개 당일 Hugging Face 일간 논문 1위에 올랐습니다.",
+   "metric": {
+    "v": "#1",
+    "l": "HF 일간 논문 최고 순위"
+   },
+   "signal": "HF 일간 논문 1위",
+   "date": "12.07",
+   "src": "emergent.sh",
+   "url": "https://emergent.sh/news/orgworld-benchmark-13-18-ai-agents-fail"
+  },
+  {
+   "cat": "research",
+   "kind": "연구",
+   "title": "AI가 짠 CUDA 커널, 테스트 통과해도 5.9%는 메모리 결함",
+   "summary": "NVIDIA 연구진이 AI가 생성한 CUDA 커널을 분석한 결과, 기능 테스트를 통과한 코드 중 일부에 메모리 안전 문제가 남아 있었습니다. 에이전트가 짠 코드의 검증 방식에 경고를 던졌습니다.",
+   "metric": {
+    "v": "5.9%",
+    "l": "메모리 안전 결함 비율"
+   },
+   "signal": "엔지니어 커뮤니티 화제",
+   "date": "12.10",
+   "src": "i10x.ai",
+   "url": "https://i10x.ai/news/llm-generated-cuda-kernels-memory-safety-data-races-nvidia-study"
+  },
+  {
+   "cat": "agent",
+   "kind": "벤치마크 · 코드",
+   "title": "OpticsLab: LLM 에이전트가 실험실 실험을 할 수 있을까",
+   "summary": "추론 문제 풀이를 넘어, 에이전트가 광학 실험을 직접 조작하고 진행하는 능력을 재는 상호작용형 벤치마크입니다. 오픈·비공개 모델을 함께 비교했습니다.",
+   "metric": {
+    "v": "#3",
+    "l": "HF 일간 논문 최고 순위"
+   },
+   "signal": "HF 일간 논문 상위권",
+   "date": "12.09",
+   "src": "arxiv.org",
+   "url": "https://arxiv.org/abs/2612.13082"
+  },
+  {
+   "cat": "agent",
+   "kind": "벤치마크",
+   "title": "코딩 에이전트는 검색 엔진을 만들 수 있을까",
+   "summary": "현실적인 47개 과제로 코딩 에이전트가 검색 엔진을 직접 만들고 최적화하게 한 첫 벤치마크입니다. 품질과 지연의 균형, 처음 보는 질의로의 일반화에서 한계가 드러났습니다.",
+   "metric": {
+    "v": "47",
+    "l": "검색 엔진 구축 과제"
+   },
+   "signal": "HF 일간 논문 상위권",
+   "date": "12.10",
+   "src": "huggingface.co/papers",
+   "url": "https://huggingface.co/papers/2612.16984"
+  },
+  {
+   "cat": "open",
+   "kind": "모델",
+   "title": "MiniMax-M4: 2.74T 파라미터, 중국산 가속기에 맞춘 플래그십",
+   "summary": "MiniMax가 총 2.74T·활성 66B 파라미터, 1M 토큰 문맥의 네이티브 멀티모달 MoE를 공개했습니다. 모든 어텐션 층에 MSA2를 쓰고 Huawei Ascend 950DT 같은 중국산 칩에 맞춰 조정했으며, 가중치는 안전성 평가 뒤 공개할 예정입니다.",
+   "metric": {
+    "v": "2.74T",
+    "l": "총 파라미터 · 활성 66B"
+   },
+   "signal": "주요 매체 대거 보도",
+   "date": "12.03",
+   "src": "braindetox.kr",
+   "url": "https://braindetox.kr/en/posts/minimax_m4_million_token_multimodal_moe.html"
+  },
+  {
+   "cat": "agent",
+   "kind": "논문 · 코드",
+   "title": "AmphionLive: 오픈소스 전이중 음성 에이전트",
+   "summary": "빠른 음성 프런트엔드와 비동기 LLM 백엔드를 묶어, 사용자가 말을 끊어도 대화와 도구 호출이 이어지는 실시간 음성 에이전트를 공개했습니다.",
+   "metric": {
+    "v": "전이중",
+    "l": "말 끊기 · 도구 호출 동시 처리"
+   },
+   "signal": "HF 인기 논문",
+   "date": "12.08",
+   "src": "amphionlive.github.io",
+   "url": "https://amphionlive.github.io"
+  },
+  {
+   "cat": "agent",
+   "kind": "논문",
+   "title": "Agentic Geometric Perception",
+   "summary": "이미지 속 기하 관계를 에이전트가 도구를 써 가며 단계적으로 파악하는 방식을 제안했습니다. 이틀 연속 Hugging Face 일간 논문 1위를 지켰습니다.",
+   "metric": {
+    "v": "2일",
+    "l": "HF 일간 논문 1위 유지"
+   },
+   "signal": "HF 일간 논문 1위",
+   "date": "12.04",
+   "src": "alphaxiv.org",
+   "url": "https://alphaxiv.org/abs/2612.06322"
+  },
+  {
+   "cat": "agent",
+   "kind": "논문",
+   "title": "Signals, Not Verdicts: 도구 쓰는 에이전트의 실행 중 보호",
+   "summary": "매 단계 허용·차단만 판정하는 대신, 실행 상태를 계속 추적하며 위험 신호를 쌓아 가는 방식으로 도구 사용 에이전트를 보호하자는 연구입니다.",
+   "metric": {
+    "v": "Stateful",
+    "l": "상태 기반 런타임 보호"
+   },
+   "signal": "HF 일간 논문 상위권",
+   "date": "12.06",
+   "src": "arxiv.org",
+   "url": "https://arxiv.org/abs/2612.06137"
+  },
+  {
+   "cat": "agent",
+   "kind": "논문",
+   "title": "Copanion: 믿을 수 있는 자율 연구 에이전트",
+   "summary": "연구 과정을 스스로 수행하면서도 결과를 검증할 수 있게 설계한 자율 연구 에이전트입니다. 공개 직후 일간 논문 상위권에 머물렀습니다.",
+   "metric": {
+    "v": "#4",
+    "l": "HF 일간 논문 최고 순위"
+   },
+   "signal": "HF 일간 논문 상위권",
+   "date": "12.06",
+   "src": "aiweekly.co",
+   "url": "https://aiweekly.co/alerts/copanion-research-agent-cuts-evidence-file-reads-517"
+  },
+  {
+   "cat": "agent",
+   "kind": "논문",
+   "title": "AutoEmbed: 코딩 에이전트가 임베딩 모델을 직접 학습시킬 수 있을까",
+   "summary": "사람이 레시피를 정하지 않아도 코딩 에이전트가 텍스트 인코더를 검색용 임베딩 모델로 키울 수 있는지 본 연구입니다. 원시 ModernBERT에서 시작해 점수를 크게 올렸지만, 이미 강한 모델을 개선할 때는 이득이 작았습니다.",
+   "metric": {
+    "v": "62.8",
+    "l": "MTEB-nano 최고 점수 (시작 38.0)"
+   },
+   "bars": [
+    [
+     "원시 인코더",
+     38.0
+    ],
+    [
+     "에이전트 최저",
+     58.2
+    ],
+    [
+     "에이전트 최고",
+     62.8
+    ]
+   ],
+   "barsLabel": "MTEB-nano",
+   "me": 2,
+   "signal": "NeurIPS 2026 논문",
+   "date": "12.01",
+   "src": "alphaxiv.org",
+   "url": "https://alphaxiv.org/abs/2612.01133"
+  },
+  {
+   "cat": "llm",
+   "kind": "논문",
+   "title": "MobileLLM-R2: 기기 안에서 추론하는 소형 모델",
+   "summary": "휴대폰 같은 기기에서 돌아가는 소형 언어 모델에 추론 능력을 더하는 방법을 다룬 연구입니다. 온디바이스 추론 경쟁이 학계에서도 이어지고 있습니다.",
+   "metric": {
+    "v": "On-device",
+    "l": "기기 내 추론"
+   },
+   "signal": "HF 일간 논문",
+   "date": "12.03",
+   "src": "arxiv.org",
+   "url": "https://arxiv.org/abs/2611.39870"
+  }
+ ]
+}

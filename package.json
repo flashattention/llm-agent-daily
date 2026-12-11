@@ -1,0 +1,5 @@
+{
+  "name": "llm-agent-daily",
+  "private": true,
+  "engines": { "node": ">=18" }
+}
