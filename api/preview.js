@@ -33,6 +33,15 @@ function pickImage(html, base) {
   return null;
 }
 
+// Images that are the same for every page on a site (logos) make poor previews.
+const GENERIC = /arxiv-logo|static\.arxiv\.org|arxiv\.org\/static|\/favicon|default[-_]?og|\/logo\.(png|svg|jpe?g)$/i;
+
+// arXiv abstract pages only carry the arXiv logo; alphaXiv serves a per-paper image.
+function sourceFor(target) {
+  const m = target.match(/^https:\/\/arxiv\.org\/abs\/([\w.\/-]+?)(v\d+)?\/?$/);
+  return m ? `https://www.alphaxiv.org/abs/${m[1]}` : target;
+}
+
 module.exports = async (req, res) => {
   const target = (req.query && req.query.url) || '';
   if (!target || !allowedUrls().has(target)) {
@@ -42,7 +51,7 @@ module.exports = async (req, res) => {
   try {
     const ctrl = new AbortController();
     const t = setTimeout(() => ctrl.abort(), 6000);
-    const r = await fetch(target, {
+    const r = await fetch(sourceFor(target), {
       signal: ctrl.signal,
       redirect: 'follow',
       headers: {
@@ -52,7 +61,7 @@ module.exports = async (req, res) => {
     });
     clearTimeout(t);
     const img = r.ok ? pickImage(await r.text(), r.url || target) : null;
-    if (!img || !/^https:\/\//.test(img)) {
+    if (!img || !/^https:\/\//.test(img) || GENERIC.test(img)) {
       res.setHeader('Cache-Control', 'public, s-maxage=3600');
       res.status(404).end();
       return;
