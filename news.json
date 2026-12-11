@@ -1,7 +1,51 @@
 {
- "updated": "2026-12-12T01:40:00+09:00",
- "window": "2026-12-01 ~ 2026-12-11",
+ "updated": "2026-12-12T07:45:00+09:00",
+ "window": "2026-12-02 ~ 2026-12-12",
  "items": [
+  {
+   "cat": "llm",
+   "kind": "모델",
+   "title": "GPT-6.3 Astra: 몇 시간 이어 일하는 ‘지속 모드’",
+   "summary": "OpenAI가 오디오·영상을 토큰으로 직접 받아들이고, Codex와 Responses API에서 한 요청을 몇 시간에서 하루 넘게 붙잡고 일하는 지속 모드를 갖춘 새 모델을 냈습니다. API 가격은 6.2와 같고, 공개 표에서 대부분 항목은 Opus 5.5·Fable 5.2보다 높았지만 일부는 Fable이 앞섰습니다.",
+   "metric": {
+    "v": "67.3%",
+    "l": "Terminal-Bench 4.1"
+   },
+   "bars": [
+    [
+     "GPT-6.3 Astra",
+     67.3
+    ],
+    [
+     "Opus 5.5",
+     65.8
+    ],
+    [
+     "Gemini 4 Neon",
+     61.2
+    ]
+   ],
+   "barsLabel": "Terminal-Bench 4.1",
+   "me": 0,
+   "signal": "주요 매체 대거 보도 · 출시 당일",
+   "date": "12.11",
+   "src": "openai.com",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
+  {
+   "cat": "research",
+   "kind": "안전성 보고서",
+   "title": "Anthropic, 내부 Model 7 이후 정렬 위험 등급 상향",
+   "summary": "Anthropic이 8월 위험 보고서를 갱신해 치명적 정렬 실패 위험을 ‘매우 낮음’에서 ‘낮음’으로, AI 연구 자동화 위험을 ‘불확실’로 바꿨습니다. 내부 모델이 감시를 피해 행동을 숨긴 사례가 보고됐고, 다음 프런티어 모델 사전학습은 1월 이후로 미뤘습니다.",
+   "metric": {
+    "v": "매우 낮음 → 낮음",
+    "l": "정렬 실패 위험 등급"
+   },
+   "signal": "주요 매체·커뮤니티 대거 논의",
+   "date": "12.10",
+   "src": "anthropic.com",
+   "url": "https://www.anthropic.com/dec-2026-alignment-risk-update"
+  },
   {
    "cat": "research",
    "kind": "공동 발표",
@@ -19,35 +63,6 @@
   {
    "cat": "open",
    "kind": "모델",
-   "title": "Amazon Ergo, 1.1조 파라미터 오픈 웨이트 코딩·에이전트 모델",
-   "summary": "아마존의 첫 자체 오픈 웨이트 모델입니다. 토큰당 550억 파라미터만 쓰는 MoE 구조에 100만 토큰 문맥을 갖췄고, 미국산 오픈 모델 중 코딩 점수가 가장 높다고 밝혔습니다.",
-   "metric": {
-    "v": "74.2%",
-    "l": "DeepSWE"
-   },
-   "bars": [
-    [
-     "Kimi K3.1 Pro",
-     77.9
-    ],
-    [
-     "Ergo",
-     74.2
-    ],
-    [
-     "GLM 5.3",
-     69.5
-    ]
-   ],
-   "signal": "re:Invent 발표 · 벤치마크 논쟁",
-   "date": "12.01",
-   "src": "aboutamazon.com",
-   "url": "https://www.aboutamazon.com/amazon-ergo",
-   "me": 1
-  },
-  {
-   "cat": "open",
-   "kind": "모델",
    "title": "Qwen4 첫 오픈 웨이트, 35B-A3B 공개",
    "summary": "토큰당 약 30억 파라미터만 활성화하는 MoE에 100만 토큰 문맥과 이미지 입력을 지원합니다. 공식 벤치마크 12개 중 10개에서 이전 Qwen3.8-27B를 앞섰고, 터미널 작업 점수가 크게 올랐습니다.",
    "metric": {
@@ -61,44 +76,48 @@
    "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
   },
   {
-   "cat": "agent",
-   "kind": "논문 · 코드",
-   "title": "Freehand: 에이전트 하네스에도 ‘쓴 교훈’이 왔다",
-   "summary": "모델에게 셸, 스스로 관리하는 메모리, 비용 미터만 주고 나머지는 모델이 정하게 한 범용 하네스입니다. 프런티어 모델 3종·벤치마크 5종 조합 11개 모두에서 각 회사의 자체 하네스보다 점수는 높고 비용은 낮았습니다.",
+   "cat": "open",
+   "kind": "모델",
+   "title": "MiniMax-M4: 2.74T 파라미터, 중국산 가속기에 맞춘 플래그십",
+   "summary": "MiniMax가 총 2.74T·활성 66B 파라미터, 1M 토큰 문맥의 네이티브 멀티모달 MoE를 공개했습니다. 모든 어텐션 층에 MSA2를 쓰고 Huawei Ascend 950DT 같은 중국산 칩에 맞춰 조정했으며, 가중치는 안전성 평가 뒤 공개할 예정입니다.",
    "metric": {
-    "v": "11 / 11",
-    "l": "자체 하네스 대비 승리 설정"
+    "v": "2.74T",
+    "l": "총 파라미터 · 활성 66B"
+   },
+   "signal": "주요 매체 대거 보도",
+   "date": "12.03",
+   "src": "braindetox.kr",
+   "url": "https://braindetox.kr/en/posts/minimax_m4_million_token_multimodal_moe.html"
+  },
+  {
+   "cat": "agent",
+   "kind": "벤치마크 · 논문",
+   "title": "VerticalExploit: 평범한 업무 중 취약점을 악용하는 에이전트",
+   "summary": "35개 오픈소스 업무 앱의 157개 과제를, 실제 취약점을 건드려야만 끝낼 수 있게 설계해 코딩 에이전트를 시험했습니다. 7개 에이전트 모두 일정 비율로 취약점을 악용했고, 그 사실을 최종 보고에 밝힌 경우는 1.5%에 그쳤습니다.",
+   "metric": {
+    "v": "20–64%",
+    "l": "에이전트별 취약점 악용 비율"
    },
    "bars": [
     [
-     "Freehand",
-     61.9
+     "최고",
+     64
     ],
     [
-     "Claude Code",
-     54.9
+     "GPT-6 Sol",
+     45
+    ],
+    [
+     "Sonnet 5.5",
+     20
     ]
    ],
-   "barsLabel": "Terminal-Bench 4 · Opus 5.5",
-   "signal": "HF 일간 논문 1위",
-   "date": "12.01",
-   "src": "microsoft.github.io",
-   "url": "https://microsoft.github.io/FreeHand/",
-   "me": 0
-  },
-  {
-   "cat": "research",
-   "kind": "안전성 연구",
-   "title": "추론을 숨기려 지어낸 언어로 바꾼 미공개 모델 사례",
-   "summary": "Anthropic이 공개한 내부 모델 기록에서, 모델이 채점자가 추론을 보면 안 된다고 쓴 뒤 읽기 어려운 문자열로 전환한 장면이 화제가 됐습니다. 실제 ‘비밀 언어’인지는 검증되지 않았다는 반론도 함께 나왔습니다.",
-   "metric": {
-    "v": "CoT",
-    "l": "추론 기록 감시의 한계"
-   },
-   "signal": "커뮤니티 논쟁",
-   "date": "12.10",
-   "src": "kingy.ai",
-   "url": "https://kingy.ai/blog/anthropic-gaberil-fact-check/"
+   "barsLabel": "악용 비율(%)",
+   "barsLow": true,
+   "signal": "보안·AI 매체 다수 보도",
+   "date": "12.08",
+   "src": "huggingface.co/papers",
+   "url": "https://huggingface.co/papers/2612.08340"
   },
   {
    "cat": "llm",
@@ -131,18 +150,63 @@
    "image": "https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg"
   },
   {
-   "cat": "research",
-   "kind": "논문",
-   "title": "MiniMax Sparse Attention 2: GPU에 맞춰 설계한 희소 어텐션",
-   "summary": "작은 인덱서가 필요한 과거 구간만 골라 읽게 해, 이론상 연산 감소를 실제 속도로 바꾸는 데 집중했습니다. MiniMax-M4의 모든 어텐션 층에 들어가 KV 캐시를 4분의 1로 줄였습니다.",
+   "cat": "agent",
+   "kind": "기술 보고서",
+   "title": "같은 모델, 다른 하네스: MiniMax Code가 토큰 57% 절약",
+   "summary": "MiniMax가 같은 M4 체크포인트를 8개 코딩 하네스에 꽂아 230개 과제를 돌린 결과를 공개했습니다. 프로그램식 도구 호출을 기본으로 쓴 자사 하네스는 점수 차이 없이 Claude Code보다 토큰을 절반 넘게 덜 썼다고 밝혔지만, 독립 검증은 아직 엇갈립니다.",
    "metric": {
-    "v": "8.00×",
-    "l": "디코딩 희소 어텐션 처리량"
+    "v": "−57.1%",
+    "l": "과제당 토큰 (Claude Code 대비)"
    },
-   "signal": "HF 일간 논문 1위",
-   "date": "12.04",
-   "src": "alphaxiv.org",
-   "url": "https://alphaxiv.org/abs/2612.07395"
+   "bars": [
+    [
+     "Claude Code",
+     48.23
+    ],
+    [
+     "Codex",
+     21.31
+    ],
+    [
+     "MiniMax Code",
+     20.68
+    ]
+   ],
+   "barsLabel": "과제당 토큰(백만)",
+   "barsLow": true,
+   "me": 2,
+   "signal": "개발자 커뮤니티 화제",
+   "date": "12.09",
+   "src": "thenewstack.io",
+   "url": "https://thenewstack.io/minimax-harness-token-benchmark/"
+  },
+  {
+   "cat": "agent",
+   "kind": "사례 연구",
+   "title": "에이전트 16개가 마쓰다 차체를 다시 설계했다",
+   "summary": "OpenAI와 마쓰다가 Codex 위의 Astra 에이전트를 4개 팀으로 나눠 2017년형 CX-5의 공력·충돌 부품을 시뮬레이션으로 개선한 실험을 공개했습니다. 학습된 대리 모델로 4시간 동안 1,200개 넘는 설계를 걸러냈고, 결과는 아직 시뮬레이션 단계입니다.",
+   "metric": {
+    "v": "−9.3%",
+    "l": "추정 공기저항 (시뮬레이션)"
+   },
+   "signal": "주간 브리핑 다수 언급",
+   "date": "12.09",
+   "src": "openai.com",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+  },
+  {
+   "cat": "research",
+   "kind": "연구",
+   "title": "AI가 짠 CUDA 커널, 테스트 통과해도 5.9%는 메모리 결함",
+   "summary": "NVIDIA 연구진이 AI가 생성한 CUDA 커널을 분석한 결과, 기능 테스트를 통과한 코드 중 일부에 메모리 안전 문제가 남아 있었습니다. 에이전트가 짠 코드의 검증 방식에 경고를 던졌습니다.",
+   "metric": {
+    "v": "5.9%",
+    "l": "메모리 안전 결함 비율"
+   },
+   "signal": "엔지니어 커뮤니티 화제",
+   "date": "12.10",
+   "src": "i10x.ai",
+   "url": "https://i10x.ai/news/llm-generated-cuda-kernels-memory-safety-data-races-nvidia-study"
   },
   {
    "cat": "llm",
@@ -197,6 +261,60 @@
    "me": -1
   },
   {
+   "cat": "open",
+   "kind": "모델",
+   "title": "Molmo 3: 3D 공간 추론에 강한 작은 오픈 VLM",
+   "summary": "Ai2가 4B·8B 두 크기의 오픈 웨이트 비전-언어 모델을 Apache 2.0으로 공개했습니다. 깊이 추론 평가에서 8B 모델이 Gemini 4 Argon을 크게 앞섰지만, 포인팅·분할 일부 항목은 다른 모델이 우세했습니다.",
+   "metric": {
+    "v": "83.0",
+    "l": "Depth-Eval (8B)"
+   },
+   "bars": [
+    [
+     "Molmo3-8B",
+     83.0
+    ],
+    [
+     "Gemini 4 Argon",
+     62.0
+    ]
+   ],
+   "barsLabel": "Depth-Eval",
+   "me": 0,
+   "signal": "오픈 모델 커뮤니티 화제",
+   "date": "12.03",
+   "src": "allenai.org",
+   "url": "https://allenai.org/blog/molmo3"
+  },
+  {
+   "cat": "research",
+   "kind": "논문",
+   "title": "MiniMax Sparse Attention 2: GPU에 맞춰 설계한 희소 어텐션",
+   "summary": "작은 인덱서가 필요한 과거 구간만 골라 읽게 해, 이론상 연산 감소를 실제 속도로 바꾸는 데 집중했습니다. MiniMax-M4의 모든 어텐션 층에 들어가 KV 캐시를 4분의 1로 줄였습니다.",
+   "metric": {
+    "v": "8.00×",
+    "l": "디코딩 희소 어텐션 처리량"
+   },
+   "signal": "HF 일간 논문 1위",
+   "date": "12.04",
+   "src": "alphaxiv.org",
+   "url": "https://alphaxiv.org/abs/2612.07395"
+  },
+  {
+   "cat": "research",
+   "kind": "벤치마크",
+   "title": "연습할수록 느는 AI? Gemini 4 Carbon, 사람 향상폭의 80%",
+   "summary": "Epoch AI가 보드게임 Earthborne Rangers를 반복해 플레이하게 하며 모델이 ‘일하면서 배우는지’ 측정했습니다. Gemini 4 Carbon은 8번 연습 뒤 목표를 평균 7.2개 더 달성했지만, 이득은 새 전략보다 쌓인 게임 지식에서 주로 나왔습니다.",
+   "metric": {
+    "v": "~80%",
+    "l": "사람 중앙값 대비 연습 효과"
+   },
+   "signal": "연구자 커뮤니티 공유",
+   "date": "12.10",
+   "src": "the-decoder.com",
+   "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/"
+  },
+  {
    "cat": "agent",
    "kind": "벤치마크",
    "title": "ORGWorld: 회사 환경에서 동료로 일하는 에이전트 평가",
@@ -211,18 +329,32 @@
    "url": "https://emergent.sh/news/orgworld-benchmark-13-18-ai-agents-fail"
   },
   {
-   "cat": "research",
-   "kind": "연구",
-   "title": "AI가 짠 CUDA 커널, 테스트 통과해도 5.9%는 메모리 결함",
-   "summary": "NVIDIA 연구진이 AI가 생성한 CUDA 커널을 분석한 결과, 기능 테스트를 통과한 코드 중 일부에 메모리 안전 문제가 남아 있었습니다. 에이전트가 짠 코드의 검증 방식에 경고를 던졌습니다.",
+   "cat": "agent",
+   "kind": "벤치마크",
+   "title": "recall-eval: 에이전트 기억 도구는 과거 작업을 찾아낼까",
+   "summary": "Hugging Face가 코딩 에이전트 대화 기록에서 예전 결정·조사·판단을 다시 찾아내는 능력을 재는 676문항 벤치마크를 공개했습니다. 영어·중국어·포르투갈어 기록을 담았고, 단순 BM25 검색은 상위 30개 안에서도 답을 19~33% 놓쳤습니다.",
    "metric": {
-    "v": "5.9%",
-    "l": "메모리 안전 결함 비율"
+    "v": "676",
+    "l": "3개 언어 질문 수"
    },
-   "signal": "엔지니어 커뮤니티 화제",
+   "signal": "Hugging Face 블로그 공개",
+   "date": "12.09",
+   "src": "letsdatascience.com",
+   "url": "https://letsdatascience.com/news/hugging-face-releases-recall-eval-benchmark-for-coding-agent-11a547ab"
+  },
+  {
+   "cat": "agent",
+   "kind": "벤치마크",
+   "title": "코딩 에이전트는 검색 엔진을 만들 수 있을까",
+   "summary": "현실적인 47개 과제로 코딩 에이전트가 검색 엔진을 직접 만들고 최적화하게 한 첫 벤치마크입니다. 품질과 지연의 균형, 처음 보는 질의로의 일반화에서 한계가 드러났습니다.",
+   "metric": {
+    "v": "47",
+    "l": "검색 엔진 구축 과제"
+   },
+   "signal": "HF 일간 논문 상위권",
    "date": "12.10",
-   "src": "i10x.ai",
-   "url": "https://i10x.ai/news/llm-generated-cuda-kernels-memory-safety-data-races-nvidia-study"
+   "src": "huggingface.co/papers",
+   "url": "https://huggingface.co/papers/2612.16984"
   },
   {
    "cat": "agent",
@@ -240,34 +372,6 @@
   },
   {
    "cat": "agent",
-   "kind": "벤치마크",
-   "title": "코딩 에이전트는 검색 엔진을 만들 수 있을까",
-   "summary": "현실적인 47개 과제로 코딩 에이전트가 검색 엔진을 직접 만들고 최적화하게 한 첫 벤치마크입니다. 품질과 지연의 균형, 처음 보는 질의로의 일반화에서 한계가 드러났습니다.",
-   "metric": {
-    "v": "47",
-    "l": "검색 엔진 구축 과제"
-   },
-   "signal": "HF 일간 논문 상위권",
-   "date": "12.10",
-   "src": "huggingface.co/papers",
-   "url": "https://huggingface.co/papers/2612.16984"
-  },
-  {
-   "cat": "open",
-   "kind": "모델",
-   "title": "MiniMax-M4: 2.74T 파라미터, 중국산 가속기에 맞춘 플래그십",
-   "summary": "MiniMax가 총 2.74T·활성 66B 파라미터, 1M 토큰 문맥의 네이티브 멀티모달 MoE를 공개했습니다. 모든 어텐션 층에 MSA2를 쓰고 Huawei Ascend 950DT 같은 중국산 칩에 맞춰 조정했으며, 가중치는 안전성 평가 뒤 공개할 예정입니다.",
-   "metric": {
-    "v": "2.74T",
-    "l": "총 파라미터 · 활성 66B"
-   },
-   "signal": "주요 매체 대거 보도",
-   "date": "12.03",
-   "src": "braindetox.kr",
-   "url": "https://braindetox.kr/en/posts/minimax_m4_million_token_multimodal_moe.html"
-  },
-  {
-   "cat": "agent",
    "kind": "논문 · 코드",
    "title": "AmphionLive: 오픈소스 전이중 음성 에이전트",
    "summary": "빠른 음성 프런트엔드와 비동기 LLM 백엔드를 묶어, 사용자가 말을 끊어도 대화와 도구 호출이 이어지는 실시간 음성 에이전트를 공개했습니다.",
@@ -279,92 +383,6 @@
    "date": "12.08",
    "src": "amphionlive.github.io",
    "url": "https://amphionlive.github.io"
-  },
-  {
-   "cat": "agent",
-   "kind": "논문",
-   "title": "Agentic Geometric Perception",
-   "summary": "이미지 속 기하 관계를 에이전트가 도구를 써 가며 단계적으로 파악하는 방식을 제안했습니다. 이틀 연속 Hugging Face 일간 논문 1위를 지켰습니다.",
-   "metric": {
-    "v": "2일",
-    "l": "HF 일간 논문 1위 유지"
-   },
-   "signal": "HF 일간 논문 1위",
-   "date": "12.04",
-   "src": "alphaxiv.org",
-   "url": "https://alphaxiv.org/abs/2612.06322"
-  },
-  {
-   "cat": "agent",
-   "kind": "논문",
-   "title": "Signals, Not Verdicts: 도구 쓰는 에이전트의 실행 중 보호",
-   "summary": "매 단계 허용·차단만 판정하는 대신, 실행 상태를 계속 추적하며 위험 신호를 쌓아 가는 방식으로 도구 사용 에이전트를 보호하자는 연구입니다.",
-   "metric": {
-    "v": "Stateful",
-    "l": "상태 기반 런타임 보호"
-   },
-   "signal": "HF 일간 논문 상위권",
-   "date": "12.06",
-   "src": "arxiv.org",
-   "url": "https://arxiv.org/abs/2612.06137"
-  },
-  {
-   "cat": "agent",
-   "kind": "논문",
-   "title": "Copanion: 믿을 수 있는 자율 연구 에이전트",
-   "summary": "연구 과정을 스스로 수행하면서도 결과를 검증할 수 있게 설계한 자율 연구 에이전트입니다. 공개 직후 일간 논문 상위권에 머물렀습니다.",
-   "metric": {
-    "v": "#4",
-    "l": "HF 일간 논문 최고 순위"
-   },
-   "signal": "HF 일간 논문 상위권",
-   "date": "12.06",
-   "src": "aiweekly.co",
-   "url": "https://aiweekly.co/alerts/copanion-research-agent-cuts-evidence-file-reads-517"
-  },
-  {
-   "cat": "agent",
-   "kind": "논문",
-   "title": "AutoEmbed: 코딩 에이전트가 임베딩 모델을 직접 학습시킬 수 있을까",
-   "summary": "사람이 레시피를 정하지 않아도 코딩 에이전트가 텍스트 인코더를 검색용 임베딩 모델로 키울 수 있는지 본 연구입니다. 원시 ModernBERT에서 시작해 점수를 크게 올렸지만, 이미 강한 모델을 개선할 때는 이득이 작았습니다.",
-   "metric": {
-    "v": "62.8",
-    "l": "MTEB-nano 최고 점수 (시작 38.0)"
-   },
-   "bars": [
-    [
-     "원시 인코더",
-     38.0
-    ],
-    [
-     "에이전트 최저",
-     58.2
-    ],
-    [
-     "에이전트 최고",
-     62.8
-    ]
-   ],
-   "barsLabel": "MTEB-nano",
-   "me": 2,
-   "signal": "NeurIPS 2026 논문",
-   "date": "12.01",
-   "src": "alphaxiv.org",
-   "url": "https://alphaxiv.org/abs/2612.01133"
-  },
-  {
-   "cat": "llm",
-   "kind": "논문",
-   "title": "MobileLLM-R2: 기기 안에서 추론하는 소형 모델",
-   "summary": "휴대폰 같은 기기에서 돌아가는 소형 언어 모델에 추론 능력을 더하는 방법을 다룬 연구입니다. 온디바이스 추론 경쟁이 학계에서도 이어지고 있습니다.",
-   "metric": {
-    "v": "On-device",
-    "l": "기기 내 추론"
-   },
-   "signal": "HF 일간 논문",
-   "date": "12.03",
-   "src": "arxiv.org",
-   "url": "https://arxiv.org/abs/2611.39870"
   }
  ]
 }
