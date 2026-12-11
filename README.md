@@ -1,4 +1,4 @@
-# LLM · Agent Daily
+# LLM · Agent News
 
 매일 아침 LLM과 AI 에이전트 분야에서 가장 화제가 된 기술 토픽 20개를 화제 순으로 보여주는 정적 사이트입니다.
 
@@ -20,5 +20,7 @@
 | `image` | 선택. 미리보기 이미지를 직접 지정 (없으면 `/api/preview`가 og:image를 찾음) |
 
 ## 배포
+
+배포 주소: https://llm-agent-news.vercel.app/
 
 Vercel에서 이 저장소를 Import하면 설정 없이 배포됩니다 (Framework Preset: Other).
