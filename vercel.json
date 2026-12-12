@@ -3,6 +3,6 @@
     "api/preview.js": { "includeFiles": "news.json", "maxDuration": 10 }
   },
   "headers": [
-    { "source": "/news.json", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }] }
+    { "source": "/news.json", "headers": [{ "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }, { "key": "Access-Control-Allow-Origin", "value": "*" }] }
   ]
 }
