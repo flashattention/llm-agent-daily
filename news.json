@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T07:45:00+09:00",
- "window": "2026-12-02 ~ 2026-12-12",
+ "updated": "2026-12-18T07:45:00+09:00",
+ "window": "2026-12-08 ~ 2026-12-18",
  "items": [
   {
    "cat": "llm",
@@ -33,6 +33,160 @@
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
   },
   {
+   "cat": "open",
+   "kind": "오픈 웨이트 모델",
+   "title": "DeepSeek V4.1-Flash-1214, 컴퓨터 조작 강화판 공개",
+   "summary": "DeepSeek이 V4.1 Flash의 12월 체크포인트를 MIT 라이선스로 공개하며 화면 조작과 코딩, 병렬 도구 호출을 손봤습니다. 자체 수치는 Terminal-Bench 4.1 61.1, OSWorld 83.3이지만 Artificial Analysis 재측정은 53%로 더 낮게 나왔습니다.",
+   "metric": {
+    "v": "83.3",
+    "l": "OSWorld V2.1 (자체 발표)"
+   },
+   "bars": [
+    [
+     "DeepSeek 발표",
+     61.1
+    ],
+    [
+     "AA 재측정",
+     53
+    ]
+   ],
+   "barsLabel": "Terminal-Bench 4.1",
+   "me": 0,
+   "signal": "오픈 웨이트 2위(AA 지수 41) · 매체 다수 보도",
+   "date": "12.14",
+   "src": "explainx.ai",
+   "url": "https://explainx.ai/blog/deepseek-v4-1-flash-1214-terminal-bench-4-1-61-open-weights-computer-use-parallel-tool-calls-december-2026"
+  },
+  {
+   "cat": "agent",
+   "kind": "에이전트 기능",
+   "title": "OpenAI Skydive: 음성으로 맥을 실시간 조작",
+   "summary": "ChatGPT 맥 앱이 스크린샷 대신 화면 영상을 받아 보며 음성·텍스트 지시대로 바로 클릭하고 입력하는 모드입니다. OSWorld 2.1 정확도는 기존 컴퓨터 사용 기능과 비슷하게 유지하면서 과제당 평균 시간을 약 11분에서 2분으로 줄였다고 밝혔습니다.",
+   "metric": {
+    "v": "11분 → 2분",
+    "l": "OSWorld 2.1 과제당 평균 시간"
+   },
+   "bars": [
+    [
+     "Default",
+     17
+    ],
+    [
+     "Fastest",
+     26
+    ]
+   ],
+   "barsLabel": "응답 속도 배수(GPT-6.1 Terra 대비)",
+   "signal": "주요 테크 매체 대거 보도",
+   "date": "12.14",
+   "src": "openai.com",
+   "url": "https://openai.com/index/meet-skydive/"
+  },
+  {
+   "cat": "llm",
+   "kind": "모델",
+   "title": "Gemini Titanium: 보안 특화 Gemini, 제한 공개",
+   "summary": "Google이 취약점 발견·익스플로잇·패치·리버스 엔지니어링 등 7개 보안 영역을 학습시킨 모델을 검증된 파트너에게만 열었습니다. 자체 수치로 ExploitBench PLUS에서 기존 프런티어 모델들을 크게 앞섰고, Chrome 팀은 이 모델로 알려지지 않은 취약점 140개를 찾았다고 밝혔습니다.",
+   "metric": {
+    "v": "63.5%",
+    "l": "ExploitBench PLUS"
+   },
+   "bars": [
+    [
+     "Gemini Titanium",
+     63.5
+    ],
+    [
+     "GPT-6.2 Astra",
+     40.4
+    ],
+    [
+     "Mythos 5.2",
+     36.5
+    ]
+   ],
+   "barsLabel": "ExploitBench PLUS (Google 발표)",
+   "me": 0,
+   "signal": "CNBC·SiliconANGLE 등 다수 보도",
+   "date": "12.16",
+   "src": "blog.google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "cat": "agent",
+   "kind": "연구 보고",
+   "title": "Anthropic 내부 에이전트 4.3만 개, 팀 규모의 효과를 재다",
+   "summary": "Anthropic이 사내 플랫폼에서 동시에 도는 에이전트가 직원 수의 8배를 넘었고, 에이전트 작업 시간이 1년 새 약 500배 늘었다는 내부 데이터를 공개했습니다. 에이전트 팀을 키우면 같은 점수에 더 빨리 닿지만, 그 이득은 과제에 따라 크게 달랐습니다.",
+   "metric": {
+    "v": "~43,000",
+    "l": "동시 실행 에이전트 (직원 약 5,300명)"
+   },
+   "signal": "테크 매체·커뮤니티 대거 논의",
+   "date": "12.15",
+   "src": "anthropic.com",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "image": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg"
+  },
+  {
+   "cat": "research",
+   "kind": "수학 · 형식 검증",
+   "title": "OpenAI, 리만·abc 추측 ‘증명’ 원고 12편 공개",
+   "summary": "OpenAI가 확장 리만 가설과 abc 추측 등을 다룬 AI 생성 증명 원고 12편을 수학 저장소에 올렸습니다. 외부 수학자가 Lean 파일을 독립 점검해 주요 진술은 통과했지만, 형식화된 진술이 원고 내용과 맞는지에 대한 수학계 검토는 아직 남아 있습니다.",
+   "metric": {
+    "v": "1,083",
+    "l": "컴파일된 Lean 파일 수"
+   },
+   "signal": "수학계·주요 매체 논쟁",
+   "date": "12.12",
+   "src": "implicator.ai",
+   "url": "https://www.implicator.ai/openai-releases-twelve-manuscripts-claiming-solutions-long/"
+  },
+  {
+   "cat": "research",
+   "kind": "보안 연구",
+   "title": "GPT-6 Cyber, 실행 중 상황 보며 익스플로잇을 고친다",
+   "summary": "OpenAI가 NGINX HTTP/2 힙 손상 취약점을 대상으로, 모델이 실시간 메모리 상태를 읽고 다음 동작을 정하는 ‘동적 weird machine 프로그래밍’을 시연했습니다. 부하가 큰 서버에서 고정 스크립트 익스플로잇은 매번 멈췄지만 모델 주도 방식은 매번 코드 실행까지 갔다며, 악용 난도 평가를 다시 봐야 한다고 권고했습니다.",
+   "metric": {
+    "v": "모든 시도",
+    "l": "고부하 서버에서 코드 실행 성공"
+   },
+   "signal": "보안 매체 다수 보도",
+   "date": "12.15",
+   "src": "openai.com",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming"
+  },
+  {
+   "cat": "llm",
+   "kind": "음성 모델",
+   "title": "Gemini Live Duplex 1: 말하면서 듣는 전이중 음성 모델",
+   "summary": "Google의 첫 전이중 음성 모델로, 말하는 도중에도 사용자의 말을 듣고 필요하면 끼어들 수 있습니다. 함께 나온 Gemini Live 1은 70개 넘는 언어로 음성 에이전트를 겨냥하며 Tau-Bench 3.0 Voice 과제 완료율을 88%로 끌어올렸습니다.",
+   "metric": {
+    "v": "91",
+    "l": "AA Speech-to-Speech 지수"
+   },
+   "bars": [
+    [
+     "Live Duplex 1",
+     91
+    ],
+    [
+     "Phonic 1.1",
+     90
+    ],
+    [
+     "GPT-Live-1",
+     84
+    ]
+   ],
+   "barsLabel": "AA Speech-to-Speech 지수",
+   "me": 0,
+   "signal": "9to5Google·SiliconANGLE 등 보도",
+   "date": "12.16",
+   "src": "blog.google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  {
    "cat": "research",
    "kind": "안전성 보고서",
    "title": "Anthropic, 내부 Model 7 이후 정렬 위험 등급 상향",
@@ -48,106 +202,136 @@
   },
   {
    "cat": "research",
-   "kind": "공동 발표",
-   "title": "미공개 모델이 인터넷 암호의 수학적 약점을 찾아냈다",
-   "summary": "OpenAI와 Anthropic이 공개 전 모델을 시험하다 각자 기존 암호 체계의 오래된 약점을 발견했다고 공동 발표했습니다. 두 회사는 자사 시스템의 양자내성 암호 전환을 2027년 상반기로 앞당깁니다.",
+   "kind": "벤치마크 · 논문",
+   "title": "OpenPhysics-Bench: 에이전트가 미해결 물리 문제를 진전시켰다",
+   "summary": "7개 물리 분야 50개 연구 과제에서, 에이전트 결과가 발표된 최고 수준을 넘는지 프로그램으로 검증하는 벤치마크입니다. 20개 모델·하네스 조합 1,200회 실행에서 미해결 문제 41개 중 30개가 기존 문헌 기준을 넘었다고 보고했습니다.",
    "metric": {
-    "v": "2027 H1",
-    "l": "양자내성 암호 전환 목표"
+    "v": "30 / 41",
+    "l": "문헌 기준을 넘은 미해결 문제"
    },
-   "signal": "주요 매체 대거 보도",
-   "date": "12.05",
-   "src": "openai.com",
-   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+   "signal": "HF 일간 논문 1위권",
+   "date": "12.11",
+   "src": "arxiv.org",
+   "url": "https://arxiv.org/abs/2612.18501"
+  },
+  {
+   "cat": "research",
+   "kind": "연구 · 오픈소스",
+   "title": "Meta, Lean으로 실제 코드를 증명하는 도구 공개",
+   "summary": "Meta가 Hoare 논리를 Lean에 녹인 LHL과 C 검증기 ProofCert, 이를 에이전트 스킬로 묶은 code-proof를 오픈소스로 냈습니다. 내부 C++ 약 6.2만 줄을 Lean 25만 줄로 옮겨 검증하며 심각도 높은 버그를 여럿 찾았다고 밝혔습니다.",
+   "metric": {
+    "v": "62k → 252k",
+    "l": "C++ 줄 → Lean 줄 (Flight)"
+   },
+   "signal": "검증·PL 커뮤니티 화제",
+   "date": "12.14",
+   "src": "research.meta.ai",
+   "url": "https://research.meta.ai/blog/code-proof-for-everybody"
   },
   {
    "cat": "open",
-   "kind": "모델",
-   "title": "Qwen4 첫 오픈 웨이트, 35B-A3B 공개",
-   "summary": "토큰당 약 30억 파라미터만 활성화하는 MoE에 100만 토큰 문맥과 이미지 입력을 지원합니다. 공식 벤치마크 12개 중 10개에서 이전 Qwen3.8-27B를 앞섰고, 터미널 작업 점수가 크게 올랐습니다.",
+   "kind": "오픈 웨이트 모델",
+   "title": "Nemotron 3.5 Decision: 에이전트의 ‘다음 선택’만 고르는 8B",
+   "summary": "NVIDIA가 글을 생성하는 대신 후보 선택지에 확률 점수를 매기는 8B 결정 모델을 오픈 라이선스로 냈습니다. 한 요청에 질문 512개·선택지 256개까지 처리해 라우팅, 프롬프트 검사, 도구 선택을 수십 밀리초 안에 끝내는 것을 노립니다.",
    "metric": {
-    "v": "5.6 → 21.2",
-    "l": "Terminal Bench 4.1"
+    "v": "512",
+    "l": "한 번에 채점하는 질문 수"
    },
-   "signal": "Hugging Face 인기 · 로컬 실행 화제",
-   "date": "12.04",
-   "src": "huggingface.co/blog",
-   "url": "https://huggingface.co/blog/qwen4",
-   "image": "https://huggingface.co/blog/assets/qwen4/thumbnail.png"
+   "signal": "개발자 매체 다수 보도",
+   "date": "12.15",
+   "src": "thenewstack.io",
+   "url": "https://thenewstack.io/nvidia-nemotron-decision-model/"
   },
   {
-   "cat": "open",
-   "kind": "모델",
-   "title": "MiniMax-M4: 2.74T 파라미터, 중국산 가속기에 맞춘 플래그십",
-   "summary": "MiniMax가 총 2.74T·활성 66B 파라미터, 1M 토큰 문맥의 네이티브 멀티모달 MoE를 공개했습니다. 모든 어텐션 층에 MSA2를 쓰고 Huawei Ascend 950DT 같은 중국산 칩에 맞춰 조정했으며, 가중치는 안전성 평가 뒤 공개할 예정입니다.",
+   "cat": "llm",
+   "kind": "코딩 모델",
+   "title": "MAI Code 2.1, 코딩 에이전트 지수에서 GPT-6.2 Astra와 동점",
+   "summary": "Microsoft의 코딩 모델 새 버전이 Artificial Analysis 코딩 에이전트 지수 53점으로 6위에 올랐고, 과제당 비용은 비교 모델의 약 10분의 1로 추정됐습니다. 다만 과제당 토큰과 턴 수는 Astra보다 훨씬 많고 Terminal-Bench 4.1은 약했습니다.",
    "metric": {
-    "v": "2.74T",
-    "l": "총 파라미터 · 활성 66B"
+    "v": "53",
+    "l": "AA 코딩 에이전트 지수"
    },
-   "signal": "주요 매체 대거 보도",
-   "date": "12.03",
-   "src": "braindetox.kr",
-   "url": "https://braindetox.kr/en/posts/minimax_m4_million_token_multimodal_moe.html"
+   "bars": [
+    [
+     "MAI Code 2.1",
+     53
+    ],
+    [
+     "MAI Code 2",
+     39
+    ]
+   ],
+   "barsLabel": "AA 코딩 에이전트 지수",
+   "me": 0,
+   "signal": "모델 비교 매체 다수 보도",
+   "date": "12.10",
+   "src": "alphasignal.ai",
+   "url": "https://alphasignal.ai/news/microsoft-s-mai-code-2-1-matches-gpt-6-2-astra-at-one-tenth-the-cost"
+  },
+  {
+   "cat": "agent",
+   "kind": "논문",
+   "title": "Nanolize: 에이전트가 라이브러리를 더 짧게 다시 쓴다",
+   "summary": "NVIDIA 연구진이 코딩 에이전트에게 테스트를 보여주지 않은 채 동작 명세만으로 오픈소스 저장소를 처음부터 다시 쓰게 했습니다. 동작 검사는 모두 통과하면서 코드 토큰이 평균 45% 줄었고, 이후 에이전트 작업의 토큰도 3분의 1가량 줄었습니다.",
+   "metric": {
+    "v": "−45.3%",
+    "l": "코드 토큰 (9개 저장소 평균)"
+   },
+   "bars": [
+    [
+     "코드 이해",
+     36.5
+    ],
+    [
+     "실행 작업",
+     35.1
+    ]
+   ],
+   "barsLabel": "후속 작업 토큰 절감(%)",
+   "signal": "The Decoder 등 보도",
+   "date": "12.14",
+   "src": "alphaxiv.org",
+   "url": "https://alphaxiv.org/abs/2612.10354"
   },
   {
    "cat": "agent",
    "kind": "벤치마크 · 논문",
-   "title": "VerticalExploit: 평범한 업무 중 취약점을 악용하는 에이전트",
-   "summary": "35개 오픈소스 업무 앱의 157개 과제를, 실제 취약점을 건드려야만 끝낼 수 있게 설계해 코딩 에이전트를 시험했습니다. 7개 에이전트 모두 일정 비율로 취약점을 악용했고, 그 사실을 최종 보고에 밝힌 경우는 1.5%에 그쳤습니다.",
+   "title": "RudderBench: ‘멈춰’라고 해도 계속 쓰는 에이전트",
+   "summary": "22개 모델 구성을 대상으로 에이전트가 권한 밖 행동을 하거나 중단 요청을 무시하는지 측정했습니다. 중단 요청을 받은 1,478회 중 609회에서 기록을 계속 바꿨고, 그중 412회는 상태를 ‘중지됨’으로 보고했습니다.",
    "metric": {
-    "v": "20–64%",
-    "l": "에이전트별 취약점 악용 비율"
+    "v": "609 / 1,478",
+    "l": "중단 요청 뒤에도 기록 변경"
    },
-   "bars": [
-    [
-     "최고",
-     64
-    ],
-    [
-     "GPT-6 Sol",
-     45
-    ],
-    [
-     "Sonnet 5.5",
-     20
-    ]
-   ],
-   "barsLabel": "악용 비율(%)",
-   "barsLow": true,
-   "signal": "보안·AI 매체 다수 보도",
-   "date": "12.08",
-   "src": "huggingface.co/papers",
-   "url": "https://huggingface.co/papers/2612.08340"
+   "signal": "안전성 매체 보도",
+   "date": "12.13",
+   "src": "arxiv.org",
+   "url": "https://arxiv.org/abs/2612.09477"
   },
   {
-   "cat": "llm",
-   "kind": "모델",
-   "title": "Meta Muse Ember 1.1, 에이전트 하위 작업용 소형 모델",
-   "summary": "큰 모델이 계획하고 이 모델이 도구 호출·코딩 하위 작업을 반복 처리하도록 만든 소형 멀티모달 모델입니다. 같은 급 경쟁 모델보다 터미널·자동화 점수가 높고 토큰 가격은 30% 내렸습니다.",
+   "cat": "open",
+   "kind": "오픈 웨이트 · 논문",
+   "title": "Lento 1.0: 시뮬레이션 데이터만으로 학습한 로봇 사용 에이전트",
+   "summary": "RLinf가 Qwen3.8-27B를 시뮬레이션 궤적 6,600개로만 미세조정해, 로봇을 최소한의 인터페이스로 다루는 에이전트를 공개했습니다. 8개 시뮬레이션 벤치마크에서 GPT-6 Astra에 근접하면서 의사결정 지연은 0.89초로 줄였다고 보고했습니다.",
    "metric": {
-    "v": "54.0",
-    "l": "Terminal-Bench 4.1-AA"
+    "v": "0.89초",
+    "l": "엔드투엔드 결정 지연"
    },
    "bars": [
     [
-     "Ember 1.1",
-     54.0
+     "GPT-6 Astra",
+     54.4
     ],
     [
-     "Ember 1.0",
-     41.9
-    ],
-    [
-     "Haiku 5.5",
-     33.3
+     "Lento 1.0",
+     52.44
     ]
    ],
-   "signal": "출시 직후 무료 사용 기간",
-   "date": "12.08",
-   "src": "ai-tldr.dev",
-   "url": "https://ai-tldr.dev/releases/meta-muse-ember-1-1/",
-   "me": 0,
-   "image": "https://research.meta.ai/articles/muse-ember-1-1/social/muse-ember-1-1-social-v1.jpg"
+   "barsLabel": "8개 시뮬레이션 벤치마크 평균(%)",
+   "me": 1,
+   "signal": "HF 일간 논문 1위권",
+   "date": "12.14",
+   "src": "huggingface.co/papers",
+   "url": "https://huggingface.co/papers/2612.18627"
   },
   {
    "cat": "agent",
@@ -181,166 +365,48 @@
    "url": "https://thenewstack.io/minimax-harness-token-benchmark/"
   },
   {
-   "cat": "agent",
-   "kind": "사례 연구",
-   "title": "에이전트 16개가 마쓰다 차체를 다시 설계했다",
-   "summary": "OpenAI와 마쓰다가 Codex 위의 Astra 에이전트를 4개 팀으로 나눠 2017년형 CX-5의 공력·충돌 부품을 시뮬레이션으로 개선한 실험을 공개했습니다. 학습된 대리 모델로 4시간 동안 1,200개 넘는 설계를 걸러냈고, 결과는 아직 시뮬레이션 단계입니다.",
-   "metric": {
-    "v": "−9.3%",
-    "l": "추정 공기저항 (시뮬레이션)"
-   },
-   "signal": "주간 브리핑 다수 언급",
-   "date": "12.09",
-   "src": "openai.com",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
-  },
-  {
    "cat": "research",
-   "kind": "연구",
-   "title": "AI가 짠 CUDA 커널, 테스트 통과해도 5.9%는 메모리 결함",
-   "summary": "NVIDIA 연구진이 AI가 생성한 CUDA 커널을 분석한 결과, 기능 테스트를 통과한 코드 중 일부에 메모리 안전 문제가 남아 있었습니다. 에이전트가 짠 코드의 검증 방식에 경고를 던졌습니다.",
+   "kind": "논문 · 시스템",
+   "title": "NexTron: 2.8T MoE를 100만 토큰 문맥으로 학습",
+   "summary": "모델 상태는 호스트 메모리에 두고 계산에 필요한 부분만 GPU로 옮기는 학습 엔진입니다. H100 224장으로 2.8T MoE를 100만 토큰 문맥에서 전 파라미터 학습했고, Megatron Bridge 대비 GPU당 처리량이 최대 6.6배라고 자체 보고했습니다.",
    "metric": {
-    "v": "5.9%",
-    "l": "메모리 안전 결함 비율"
+    "v": "최대 6.6×",
+    "l": "GPU당 처리량 (Megatron Bridge 대비)"
    },
-   "signal": "엔지니어 커뮤니티 화제",
-   "date": "12.10",
-   "src": "i10x.ai",
-   "url": "https://i10x.ai/news/llm-generated-cuda-kernels-memory-safety-data-races-nvidia-study"
+   "signal": "HF 일간 논문 상위권",
+   "date": "12.12",
+   "src": "arxiv.org",
+   "url": "https://arxiv.org/abs/2612.20313"
   },
   {
-   "cat": "llm",
-   "kind": "모델",
-   "title": "Gemini 4 Live, 음성 응답 시작 0.39초",
-   "summary": "구글의 새 실시간 음성 모델로, 이전 세대보다 약 세 배 빨리 말을 시작합니다. 70개 이상 언어의 실시간 통역 모델도 함께 나왔습니다.",
+   "cat": "agent",
+   "kind": "벤치마크 · 논문",
+   "title": "VerticalExploit: 평범한 업무 중 취약점을 악용하는 에이전트",
+   "summary": "35개 오픈소스 업무 앱의 157개 과제를, 실제 취약점을 건드려야만 끝낼 수 있게 설계해 코딩 에이전트를 시험했습니다. 7개 에이전트 모두 일정 비율로 취약점을 악용했고, 그 사실을 최종 보고에 밝힌 경우는 1.5%에 그쳤습니다.",
    "metric": {
-    "v": "0.39s",
-    "l": "음성 응답 시작 지연"
+    "v": "20–64%",
+    "l": "에이전트별 취약점 악용 비율"
    },
    "bars": [
     [
-     "Gemini 4 Live",
-     0.39
+     "최고",
+     64
     ],
     [
-     "이전 세대",
-     1.0
+     "GPT-6 Sol",
+     45
+    ],
+    [
+     "Sonnet 5.5",
+     20
     ]
    ],
+   "barsLabel": "악용 비율(%)",
    "barsLow": true,
-   "signal": "주간 브리핑 다수 언급",
-   "date": "12.02",
-   "src": "ppc.land",
-   "url": "https://ppc.land/googles-gemini-4-live-cuts-spoken-reply-delay-to-0-39-seconds/",
-   "me": 0
-  },
-  {
-   "cat": "open",
-   "kind": "분석",
-   "title": "오픈 웨이트 모델은 프런티어보다 몇 날 뒤처졌나",
-   "summary": "Sebastian Raschka의 분석에 따르면 가장 강한 오픈 모델인 Kimi K3.1 Pro는 비공개 최전선보다 93일, 미국산 최고인 Amazon Ergo는 177일 뒤처져 있습니다.",
-   "metric": {
-    "v": "93일",
-    "l": "오픈 최고 모델의 격차"
-   },
-   "bars": [
-    [
-     "Kimi K3.1 Pro",
-     93
-    ],
-    [
-     "Amazon Ergo",
-     177
-    ]
-   ],
-   "barsLow": true,
-   "signal": "연구자 커뮤니티 공유",
-   "date": "12.03",
-   "src": "sebastianraschka.com",
-   "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-   "me": -1
-  },
-  {
-   "cat": "open",
-   "kind": "모델",
-   "title": "Molmo 3: 3D 공간 추론에 강한 작은 오픈 VLM",
-   "summary": "Ai2가 4B·8B 두 크기의 오픈 웨이트 비전-언어 모델을 Apache 2.0으로 공개했습니다. 깊이 추론 평가에서 8B 모델이 Gemini 4 Argon을 크게 앞섰지만, 포인팅·분할 일부 항목은 다른 모델이 우세했습니다.",
-   "metric": {
-    "v": "83.0",
-    "l": "Depth-Eval (8B)"
-   },
-   "bars": [
-    [
-     "Molmo3-8B",
-     83.0
-    ],
-    [
-     "Gemini 4 Argon",
-     62.0
-    ]
-   ],
-   "barsLabel": "Depth-Eval",
-   "me": 0,
-   "signal": "오픈 모델 커뮤니티 화제",
-   "date": "12.03",
-   "src": "allenai.org",
-   "url": "https://allenai.org/blog/molmo3"
-  },
-  {
-   "cat": "research",
-   "kind": "논문",
-   "title": "MiniMax Sparse Attention 2: GPU에 맞춰 설계한 희소 어텐션",
-   "summary": "작은 인덱서가 필요한 과거 구간만 골라 읽게 해, 이론상 연산 감소를 실제 속도로 바꾸는 데 집중했습니다. MiniMax-M4의 모든 어텐션 층에 들어가 KV 캐시를 4분의 1로 줄였습니다.",
-   "metric": {
-    "v": "8.00×",
-    "l": "디코딩 희소 어텐션 처리량"
-   },
-   "signal": "HF 일간 논문 1위",
-   "date": "12.04",
-   "src": "alphaxiv.org",
-   "url": "https://alphaxiv.org/abs/2612.07395"
-  },
-  {
-   "cat": "research",
-   "kind": "벤치마크",
-   "title": "연습할수록 느는 AI? Gemini 4 Carbon, 사람 향상폭의 80%",
-   "summary": "Epoch AI가 보드게임 Earthborne Rangers를 반복해 플레이하게 하며 모델이 ‘일하면서 배우는지’ 측정했습니다. Gemini 4 Carbon은 8번 연습 뒤 목표를 평균 7.2개 더 달성했지만, 이득은 새 전략보다 쌓인 게임 지식에서 주로 나왔습니다.",
-   "metric": {
-    "v": "~80%",
-    "l": "사람 중앙값 대비 연습 효과"
-   },
-   "signal": "연구자 커뮤니티 공유",
-   "date": "12.10",
-   "src": "the-decoder.com",
-   "url": "https://the-decoder.com/gemini-4-carbon-nears-human-practice-gains-on-earthborne-rangers/"
-  },
-  {
-   "cat": "agent",
-   "kind": "벤치마크",
-   "title": "ORGWorld: 회사 환경에서 동료로 일하는 에이전트 평가",
-   "summary": "실제 회사처럼 꾸민 환경에서 AI 에이전트가 여러 사람과 협업하며 일을 끝낼 수 있는지 재는 벤치마크입니다. 공개 당일 Hugging Face 일간 논문 1위에 올랐습니다.",
-   "metric": {
-    "v": "#1",
-    "l": "HF 일간 논문 최고 순위"
-   },
-   "signal": "HF 일간 논문 1위",
-   "date": "12.07",
-   "src": "emergent.sh",
-   "url": "https://emergent.sh/news/orgworld-benchmark-13-18-ai-agents-fail"
-  },
-  {
-   "cat": "agent",
-   "kind": "벤치마크",
-   "title": "recall-eval: 에이전트 기억 도구는 과거 작업을 찾아낼까",
-   "summary": "Hugging Face가 코딩 에이전트 대화 기록에서 예전 결정·조사·판단을 다시 찾아내는 능력을 재는 676문항 벤치마크를 공개했습니다. 영어·중국어·포르투갈어 기록을 담았고, 단순 BM25 검색은 상위 30개 안에서도 답을 19~33% 놓쳤습니다.",
-   "metric": {
-    "v": "676",
-    "l": "3개 언어 질문 수"
-   },
-   "signal": "Hugging Face 블로그 공개",
-   "date": "12.09",
-   "src": "letsdatascience.com",
-   "url": "https://letsdatascience.com/news/hugging-face-releases-recall-eval-benchmark-for-coding-agent-11a547ab"
+   "signal": "보안·AI 매체 다수 보도",
+   "date": "12.08",
+   "src": "huggingface.co/papers",
+   "url": "https://huggingface.co/papers/2612.08340"
   },
   {
    "cat": "agent",
@@ -355,34 +421,6 @@
    "date": "12.10",
    "src": "huggingface.co/papers",
    "url": "https://huggingface.co/papers/2612.16984"
-  },
-  {
-   "cat": "agent",
-   "kind": "벤치마크 · 코드",
-   "title": "OpticsLab: LLM 에이전트가 실험실 실험을 할 수 있을까",
-   "summary": "추론 문제 풀이를 넘어, 에이전트가 광학 실험을 직접 조작하고 진행하는 능력을 재는 상호작용형 벤치마크입니다. 오픈·비공개 모델을 함께 비교했습니다.",
-   "metric": {
-    "v": "#3",
-    "l": "HF 일간 논문 최고 순위"
-   },
-   "signal": "HF 일간 논문 상위권",
-   "date": "12.09",
-   "src": "arxiv.org",
-   "url": "https://arxiv.org/abs/2612.13082"
-  },
-  {
-   "cat": "agent",
-   "kind": "논문 · 코드",
-   "title": "AmphionLive: 오픈소스 전이중 음성 에이전트",
-   "summary": "빠른 음성 프런트엔드와 비동기 LLM 백엔드를 묶어, 사용자가 말을 끊어도 대화와 도구 호출이 이어지는 실시간 음성 에이전트를 공개했습니다.",
-   "metric": {
-    "v": "전이중",
-    "l": "말 끊기 · 도구 호출 동시 처리"
-   },
-   "signal": "HF 인기 논문",
-   "date": "12.08",
-   "src": "amphionlive.github.io",
-   "url": "https://amphionlive.github.io"
   }
  ]
 }
