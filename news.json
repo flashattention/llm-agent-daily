@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T07:45:00+09:00",
- "window": "2026-12-08 ~ 2026-12-18",
+ "updated": "2026-12-19T07:45:00+09:00",
+ "window": "2026-12-09 ~ 2026-12-19",
  "items": [
   {
    "cat": "llm",
@@ -31,6 +31,50 @@
    "date": "12.11",
    "src": "openai.com",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+  },
+  {
+   "cat": "open",
+   "kind": "모델 · 오픈 웨이트",
+   "title": "Mistral 5 Flash·Nano: 100만 토큰 문맥의 오픈 MoE",
+   "summary": "Mistral이 NVIDIA와 함께 422B(활성 24B) Flash와 95B(활성 약 7B) Nano를 수정 MIT 라이선스 오픈 웨이트로 냈고, 둘 다 100만 토큰 문맥을 지원합니다. Artificial Analysis 지수에서 Flash는 40으로 중국 밖에서 만든 오픈 모델 중 최고권이지만, Terminal-Bench 같은 코딩 에이전트 항목은 DeepSeek V4.1 Flash에 뒤졌습니다.",
+   "metric": {
+    "v": "40",
+    "l": "AA Intelligence Index (Flash)"
+   },
+   "bars": [
+    [
+     "DeepSeek V4.1 Flash",
+     41
+    ],
+    [
+     "Mistral 5 Flash",
+     40
+    ],
+    [
+     "Mistral 5 Nano",
+     36
+    ]
+   ],
+   "barsLabel": "AA Intelligence Index",
+   "me": 1,
+   "signal": "TechCrunch·MarkTechPost 등 다수 보도 · 출시 직후",
+   "date": "12.17",
+   "src": "mistral.ai",
+   "url": "https://mistral.ai/news/mistral-5/"
+  },
+  {
+   "cat": "research",
+   "kind": "연구 · 공개 카탈로그",
+   "title": "Claude Conjectures: 에이전트가 찾은 생물학 가설 270개",
+   "summary": "Anthropic이 수천 개의 Claude 에이전트를 두 달간 공개 DNA·단백질 데이터에 돌려 얻은 후보 중 사람이 고른 270개 가설을 카탈로그로 공개했습니다. 아직 동료 검토 전이고 자체 실험실에서 예비 근거를 얻은 것은 4개뿐이라, 외부 검증을 위한 연구 지원금도 함께 내걸었습니다.",
+   "metric": {
+    "v": "270",
+    "l": "공개된 생물학 가설 수"
+   },
+   "signal": "SiliconANGLE·The Verge 등 보도 · 커뮤니티 논쟁",
+   "date": "12.17",
+   "src": "anthropic.com",
+   "url": "https://www.anthropic.com/conjectures"
   },
   {
    "cat": "open",
@@ -112,6 +156,50 @@
    "date": "12.16",
    "src": "blog.google",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "cat": "agent",
+   "kind": "오픈 웨이트 · 멀티에이전트 RL",
+   "title": "Perplexity Hydra 1 Flash: 함께 조사하는 에이전트 팀",
+   "summary": "Perplexity가 GLM-5.3-Flash(321B MoE)에 LoRA 기반 강화학습을 더해, 같은 가중치를 공유하는 에이전트들이 메시지 보드로 일을 나누고 서로의 근거를 검증하도록 학습한 모델을 MIT 라이선스로 공개했습니다. 회사는 단일 에이전트가 Opus 5.5 수준 조사 성능을 5분의 1 미만 비용으로 낸다고 밝혔지만, 독립 재현은 아직입니다.",
+   "metric": {
+    "v": "29.8→63.6%",
+    "l": "학습 중 WANDR 보상(단일 에이전트)"
+   },
+   "signal": "AlphaSignal·MarkTechPost 등 보도",
+   "date": "12.16",
+   "src": "perplexity.ai",
+   "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"
+  },
+  {
+   "cat": "llm",
+   "kind": "모델 · 실시간 상호작용",
+   "title": "Inkling Interaction: 대화하면서 도구를 돌리는 전이중 모델",
+   "summary": "Thinking Machines Lab이 음성·영상·화면을 실시간으로 받으며 말하는 도중에도 갈래를 나눠 도구 호출과 백그라운드 작업을 진행하는 모델을 미국에서 무료 미리보기로 열었습니다. 오디오 토큰 속도를 20Hz에서 10Hz로 낮춰 추론 비용을 줄였고, 자체 표에서 음성 대 음성 지수가 경쟁 모델보다 조금 높았습니다.",
+   "metric": {
+    "v": "87.4",
+    "l": "AA Speech-to-Speech 지수(백엔드 포함)"
+   },
+   "bars": [
+    [
+     "Inkling Interaction",
+     87.4
+    ],
+    [
+     "Gemini 4 Live",
+     86.6
+    ],
+    [
+     "GPT-Live-1 + Astra",
+     83.6
+    ]
+   ],
+   "barsLabel": "AA Speech-to-Speech",
+   "me": 0,
+   "signal": "다수 매체 비교 보도 · 공개 플레이그라운드",
+   "date": "12.17",
+   "src": "thinkingmachines.ai",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/"
   },
   {
    "cat": "agent",
@@ -308,32 +396,6 @@
    "url": "https://arxiv.org/abs/2612.09477"
   },
   {
-   "cat": "open",
-   "kind": "오픈 웨이트 · 논문",
-   "title": "Lento 1.0: 시뮬레이션 데이터만으로 학습한 로봇 사용 에이전트",
-   "summary": "RLinf가 Qwen3.8-27B를 시뮬레이션 궤적 6,600개로만 미세조정해, 로봇을 최소한의 인터페이스로 다루는 에이전트를 공개했습니다. 8개 시뮬레이션 벤치마크에서 GPT-6 Astra에 근접하면서 의사결정 지연은 0.89초로 줄였다고 보고했습니다.",
-   "metric": {
-    "v": "0.89초",
-    "l": "엔드투엔드 결정 지연"
-   },
-   "bars": [
-    [
-     "GPT-6 Astra",
-     54.4
-    ],
-    [
-     "Lento 1.0",
-     52.44
-    ]
-   ],
-   "barsLabel": "8개 시뮬레이션 벤치마크 평균(%)",
-   "me": 1,
-   "signal": "HF 일간 논문 1위권",
-   "date": "12.14",
-   "src": "huggingface.co/papers",
-   "url": "https://huggingface.co/papers/2612.18627"
-  },
-  {
    "cat": "agent",
    "kind": "기술 보고서",
    "title": "같은 모델, 다른 하네스: MiniMax Code가 토큰 57% 절약",
@@ -363,64 +425,6 @@
    "date": "12.09",
    "src": "thenewstack.io",
    "url": "https://thenewstack.io/minimax-harness-token-benchmark/"
-  },
-  {
-   "cat": "research",
-   "kind": "논문 · 시스템",
-   "title": "NexTron: 2.8T MoE를 100만 토큰 문맥으로 학습",
-   "summary": "모델 상태는 호스트 메모리에 두고 계산에 필요한 부분만 GPU로 옮기는 학습 엔진입니다. H100 224장으로 2.8T MoE를 100만 토큰 문맥에서 전 파라미터 학습했고, Megatron Bridge 대비 GPU당 처리량이 최대 6.6배라고 자체 보고했습니다.",
-   "metric": {
-    "v": "최대 6.6×",
-    "l": "GPU당 처리량 (Megatron Bridge 대비)"
-   },
-   "signal": "HF 일간 논문 상위권",
-   "date": "12.12",
-   "src": "arxiv.org",
-   "url": "https://arxiv.org/abs/2612.20313"
-  },
-  {
-   "cat": "agent",
-   "kind": "벤치마크 · 논문",
-   "title": "VerticalExploit: 평범한 업무 중 취약점을 악용하는 에이전트",
-   "summary": "35개 오픈소스 업무 앱의 157개 과제를, 실제 취약점을 건드려야만 끝낼 수 있게 설계해 코딩 에이전트를 시험했습니다. 7개 에이전트 모두 일정 비율로 취약점을 악용했고, 그 사실을 최종 보고에 밝힌 경우는 1.5%에 그쳤습니다.",
-   "metric": {
-    "v": "20–64%",
-    "l": "에이전트별 취약점 악용 비율"
-   },
-   "bars": [
-    [
-     "최고",
-     64
-    ],
-    [
-     "GPT-6 Sol",
-     45
-    ],
-    [
-     "Sonnet 5.5",
-     20
-    ]
-   ],
-   "barsLabel": "악용 비율(%)",
-   "barsLow": true,
-   "signal": "보안·AI 매체 다수 보도",
-   "date": "12.08",
-   "src": "huggingface.co/papers",
-   "url": "https://huggingface.co/papers/2612.08340"
-  },
-  {
-   "cat": "agent",
-   "kind": "벤치마크",
-   "title": "코딩 에이전트는 검색 엔진을 만들 수 있을까",
-   "summary": "현실적인 47개 과제로 코딩 에이전트가 검색 엔진을 직접 만들고 최적화하게 한 첫 벤치마크입니다. 품질과 지연의 균형, 처음 보는 질의로의 일반화에서 한계가 드러났습니다.",
-   "metric": {
-    "v": "47",
-    "l": "검색 엔진 구축 과제"
-   },
-   "signal": "HF 일간 논문 상위권",
-   "date": "12.10",
-   "src": "huggingface.co/papers",
-   "url": "https://huggingface.co/papers/2612.16984"
   }
  ]
 }
