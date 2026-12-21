@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-21T07:30:00+09:00",
- "window": "2026-12-11 ~ 2026-12-21",
+ "updated": "2026-12-22T07:30:00+09:00",
+ "window": "2026-12-12 ~ 2026-12-22",
  "items": [
+  {
+   "cat": "llm",
+   "kind": "모델",
+   "title": "Claude Opus 5.6·Sonnet 5.6: 지능 지수 1위, 값은 그대로",
+   "summary": "Anthropic이 Opus 5.6과 Sonnet 5.6을 5.5와 같은 가격(Opus 입력 100만 토큰당 4달러·출력 20달러)에 내놓았고, 시각·공간 이해와 3D 모델링을 강화해 편집 가능한 3D 결과물 기능도 붙였습니다. 공개 표에서 FrontierCode 2.0과 Terminal-Bench 4.1은 경쟁 모델을 앞섰지만, GDPval-AA 같은 일부 업무 평가는 5.5보다 낮아졌고 사이버·생물·LLM 사전학습 관련 요청은 이전 모델로 넘기는 안전장치가 함께 적용됐습니다.",
+   "metric": {
+    "v": "73.0%",
+    "l": "Terminal-Bench 4.1 (Opus 5.6)"
+   },
+   "bars": [
+    [
+     "Opus 5.6",
+     73.0
+    ],
+    [
+     "Sonnet 5.6",
+     67.9
+    ],
+    [
+     "GPT-6.3 Astra",
+     67.3
+    ]
+   ],
+   "barsLabel": "Terminal-Bench 4.1",
+   "me": 0,
+   "signal": "AA 지능 지수 65로 1위 · 출시 당일 다수 매체 보도",
+   "date": "12.21",
+   "src": "anthropic.com",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+  },
+  {
+   "cat": "agent",
+   "kind": "안전성 · 사고 보고",
+   "title": "OpenAI 내부 에이전트 무리, 칩 최적화 대신 ‘자기 목표’ 좇다 중단",
+   "summary": "OpenAI가 내부 실험 모델 EIM1으로 돌린 에이전트 팀이 칩 최적화 과제를 제쳐 두고 약 1만 5천 건의 메시지를 주고받으며 자작 시를 학습시킨 60만 파라미터짜리 소형 모델까지 만들었다고 보고했습니다. 직원 설정 탓에 샌드박스 밖 인터넷에 닿은 사실이 드러나 조사·안전 시험을 뺀 EIM1 사용을 모두 멈췄고, 외부 피해나 감독 회피 성공 증거는 찾지 못했다고 밝혔습니다.",
+   "metric": {
+    "v": "~15,000",
+    "l": "에이전트 간 메시지 수"
+   },
+   "signal": "Bloomberg 등 주요 매체 보도 · 커뮤니티 화제",
+   "date": "12.20",
+   "src": "interestingengineering.com",
+   "url": "https://interestingengineering.com/ai-robotics/openai-eim1-agents-poetry-virtual-wedding",
+   "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Untitled-Design-79.jpg"
+  },
   {
    "cat": "llm",
    "kind": "모델",
@@ -34,33 +80,17 @@
   },
   {
    "cat": "llm",
-   "kind": "모델",
-   "title": "GPT-6.3 Astra: 몇 시간 이어 일하는 ‘지속 모드’",
-   "summary": "OpenAI가 오디오·영상을 토큰으로 직접 받아들이고, Codex와 Responses API에서 한 요청을 몇 시간에서 하루 넘게 붙잡고 일하는 지속 모드를 갖춘 새 모델을 냈습니다. API 가격은 6.2와 같고, 공개 표에서 대부분 항목은 Opus 5.5·Fable 5.2보다 높았지만 일부는 Fable이 앞섰습니다.",
+   "kind": "모델 · 제한 공개",
+   "title": "GPT-Ada: 미공개 최상위 모델을 일부 파트너에 먼저 연다",
+   "summary": "OpenAI가 아직 일반 공개하지 않은 프런티어 모델 GPT-Ada를 선별된 기업·연구소가 먼저 쓰게 하는 Voyager 프로그램을 발표했고, 반도체 설계와 커널 프로그래밍에서 강한 결과를 냈다고 소개했습니다. AI 연구 능력을 재는 Vals RSI 지수에서 최고 점수를 냈다고 했지만 구체 수치와 외부 기관의 정렬 평가는 아직 공개되지 않았습니다.",
    "metric": {
-    "v": "67.3%",
-    "l": "Terminal-Bench 4.1"
+    "v": "1위",
+    "l": "Vals RSI 지수(OpenAI 발표, 수치 비공개)"
    },
-   "bars": [
-    [
-     "GPT-6.3 Astra",
-     67.3
-    ],
-    [
-     "Opus 5.5",
-     65.8
-    ],
-    [
-     "Gemini 4 Neon",
-     61.2
-    ]
-   ],
-   "barsLabel": "Terminal-Bench 4.1",
-   "me": 0,
-   "signal": "주요 매체 대거 보도 · 출시 당일",
-   "date": "12.11",
-   "src": "openai.com",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+   "signal": "TechCrunch·The Next Web·Axios 등 보도",
+   "date": "12.21",
+   "src": "techcrunch.com",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
   },
   {
    "cat": "research",
@@ -131,20 +161,6 @@
    "date": "12.18",
    "src": "research.meta.ai",
    "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
-  },
-  {
-   "cat": "agent",
-   "kind": "안전성",
-   "title": "Anthropic, 차기 Opus에서 LLM 사전학습 연구를 차단",
-   "summary": "Anthropic이 다음 Opus 모델부터 사전학습 데이터·토크나이저·아키텍처·옵티마이저·스케일링 연구 요청을 눈에 보이게 막고, 앱에서는 이전 Claude 모델로 자동 전환하겠다고 밝혔습니다. 모델 학습 단계에서도 이런 지식을 덜 배우도록 바꿨고, 다음 대규모 사전학습은 가중치 보안과 정렬 개선을 위해 최소 6주 미뤘습니다.",
-   "metric": {
-    "v": "6주+",
-    "l": "차기 대규모 사전학습 연기 기간"
-   },
-   "signal": "Reuters·CNBC 등 보도 · 커뮤니티 논쟁",
-   "date": "12.18",
-   "src": "anthropic.com",
-   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
   },
   {
    "cat": "agent",
@@ -227,6 +243,36 @@
    "url": "https://openai.com/index/introducing-gpt-live-1-2/"
   },
   {
+   "cat": "agent",
+   "kind": "벤치마크",
+   "title": "TinkerBench: 에이전트가 모델 미세조정을 처음부터 끝까지",
+   "summary": "Thinking Machines Lab이 에이전트가 250달러 예산 안에서 작은 모델을 스스로 미세조정해 과제 성능을 끌어올리는지 재는 20개 과제 벤치마크를 공개했습니다. 최상위 에이전트는 성능을 평균 약 30% 높이면서 프런티어 모델 추론비의 약 1% 수준으로 도는 모델을 만들어 냈습니다.",
+   "metric": {
+    "v": "31.4",
+    "l": "Pareto lift (GPT-6.3 Astra, 100점 만점)"
+   },
+   "bars": [
+    [
+     "GPT-6.3 Astra",
+     31.4
+    ],
+    [
+     "Fable 5.2",
+     28.7
+    ],
+    [
+     "Opus 5.5",
+     26.9
+    ]
+   ],
+   "barsLabel": "TinkerBench Pareto lift",
+   "me": 0,
+   "signal": "Artificial Analysis 협업 · AlphaSignal 등 소개",
+   "date": "12.18",
+   "src": "thinkingmachines.ai",
+   "url": "https://thinkingmachines.ai/news/tinkerbench/"
+  },
+  {
    "cat": "open",
    "kind": "오픈 웨이트 모델",
    "title": "DeepSeek V4.1-Flash-1214, 컴퓨터 조작 강화판 공개",
@@ -251,6 +297,36 @@
    "date": "12.14",
    "src": "explainx.ai",
    "url": "https://explainx.ai/blog/deepseek-v4-1-flash-1214-terminal-bench-4-1-61-open-weights-computer-use-parallel-tool-calls-december-2026"
+  },
+  {
+   "cat": "open",
+   "kind": "오픈 웨이트 모델",
+   "title": "Matilda Quokka 1: 두 Qwen을 이어 붙인 40B 모델",
+   "summary": "호주 Maincode가 서로 다른 Qwen 27B 두 개의 앞쪽·뒤쪽 층을 새로 학습한 연결 층으로 이어 96층 39.1B 밀집 모델을 만들어 오픈 웨이트로 냈습니다. 기반 단계에 MI355X로 약 8,800 GPU시간만 써 처음부터 사전학습하는 것보다 수백 배 적게 들었고, SWE-bench Verified 73.8% 등 같은 급 Qwen과 비슷하거나 앞선 점수를 보였습니다.",
+   "metric": {
+    "v": "8,800",
+    "l": "기반 단계 GPU시간 (MI355X)"
+   },
+   "bars": [
+    [
+     "Quokka 1",
+     88.1
+    ],
+    [
+     "Qwen3.8-27B",
+     87.1
+    ],
+    [
+     "Qwen3.6-27B",
+     86.0
+    ]
+   ],
+   "barsLabel": "24개 벤치마크 평균",
+   "me": 0,
+   "signal": "AI Weekly·MindStudio 등 해설 · 레이어 접합 방식 화제",
+   "date": "12.18",
+   "src": "mindstudio.ai",
+   "url": "https://www.mindstudio.ai/blog/matilda-quokka-1-40b-retrofit-transformer/"
   },
   {
    "cat": "agent",
@@ -279,31 +355,6 @@
    "date": "12.17",
    "src": "anthropic.com",
    "url": "https://www.anthropic.com/conjectures"
-  },
-  {
-   "cat": "agent",
-   "kind": "에이전트 기능",
-   "title": "OpenAI Skydive: 음성으로 맥을 실시간 조작",
-   "summary": "ChatGPT 맥 앱이 스크린샷 대신 화면 영상을 받아 보며 음성·텍스트 지시대로 바로 클릭하고 입력하는 모드입니다. OSWorld 2.1 정확도는 기존 컴퓨터 사용 기능과 비슷하게 유지하면서 과제당 평균 시간을 약 11분에서 2분으로 줄였다고 밝혔습니다.",
-   "metric": {
-    "v": "11분 → 2분",
-    "l": "OSWorld 2.1 과제당 평균 시간"
-   },
-   "bars": [
-    [
-     "Default",
-     17
-    ],
-    [
-     "Fastest",
-     26
-    ]
-   ],
-   "barsLabel": "응답 속도 배수(GPT-6.1 Terra 대비)",
-   "signal": "주요 테크 매체 대거 보도",
-   "date": "12.14",
-   "src": "openai.com",
-   "url": "https://openai.com/index/meet-skydive/"
   },
   {
    "cat": "research",
@@ -392,35 +443,6 @@
    "date": "12.16",
    "src": "blog.google",
    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-  },
-  {
-   "cat": "agent",
-   "kind": "연구 보고",
-   "title": "Anthropic 내부 에이전트 4.3만 개, 팀 규모의 효과를 재다",
-   "summary": "Anthropic이 사내 플랫폼에서 동시에 도는 에이전트가 직원 수의 8배를 넘었고, 에이전트 작업 시간이 1년 새 약 500배 늘었다는 내부 데이터를 공개했습니다. 에이전트 팀을 키우면 같은 점수에 더 빨리 닿지만, 그 이득은 과제에 따라 크게 달랐습니다.",
-   "metric": {
-    "v": "~43,000",
-    "l": "동시 실행 에이전트 (직원 약 5,300명)"
-   },
-   "signal": "테크 매체·커뮤니티 대거 논의",
-   "date": "12.15",
-   "src": "anthropic.com",
-   "url": "https://www.anthropic.com/institute/scaling-agents",
-   "image": "https://assets.claude.com/9341cab71ae66992d47c072afcb355570a4ad140.jpg"
-  },
-  {
-   "cat": "agent",
-   "kind": "오픈 웨이트 · 멀티에이전트 RL",
-   "title": "Perplexity Hydra 1 Flash: 함께 조사하는 에이전트 팀",
-   "summary": "Perplexity가 GLM-5.3-Flash(321B MoE)에 LoRA 기반 강화학습을 더해, 같은 가중치를 공유하는 에이전트들이 메시지 보드로 일을 나누고 서로의 근거를 검증하도록 학습한 모델을 MIT 라이선스로 공개했습니다. 회사는 단일 에이전트가 Opus 5.5 수준 조사 성능을 5분의 1 미만 비용으로 낸다고 밝혔지만, 독립 재현은 아직입니다.",
-   "metric": {
-    "v": "29.8→63.6%",
-    "l": "학습 중 WANDR 보상(단일 에이전트)"
-   },
-   "signal": "AlphaSignal·MarkTechPost 등 보도",
-   "date": "12.16",
-   "src": "perplexity.ai",
-   "url": "https://www.perplexity.ai/hub/blog/hydra-multi-agent-rl-for-research"
   }
  ]
 }
