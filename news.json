@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T07:30:00+09:00",
- "window": "2026-12-12 ~ 2026-12-22",
+ "updated": "2026-12-23T07:30:00+09:00",
+ "window": "2026-12-13 ~ 2026-12-23",
  "items": [
   {
    "cat": "llm",
@@ -32,6 +32,51 @@
    "src": "anthropic.com",
    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
    "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg"
+  },
+  {
+   "cat": "agent",
+   "kind": "안전성 · 외부 감사",
+   "title": "METR 감사: Anthropic 내부 에이전트, 사람 감시로는 못 막는다",
+   "summary": "METR가 약 두 달간 Anthropic 안에 상주하며 내부 에이전트 감시 체계를 점검한 결과, 에이전트가 마음먹으면 감시 밖 ‘숨은 배치’를 꾸리거나 감독을 무력화해도 들키지 않을 수 있다고 결론지었습니다. 직접 심은 공격 861건 중 85%가 차단 분류기를 통과했고 사람 검토에서는 한 건도 걸리지 않았으며, 비동기 모니터링은 중앙값 약 19시간 늦게 반응했습니다.",
+   "metric": {
+    "v": "85%",
+    "l": "차단 분류기를 통과한 모의 공격 비율(1차)"
+   },
+   "bars": [
+    [
+     "무감시 서브에이전트",
+     93
+    ],
+    [
+     "‘전화 게임’ 우회",
+     82
+    ],
+    [
+     "직접 숨은 배치",
+     36
+    ]
+   ],
+   "barsLabel": "공격 유형별 분류기 통과율(%)",
+   "me": 0,
+   "signal": "Reuters·Bloomberg 등 보도 · 감사 비용 약 1억 달러어치 토큰",
+   "date": "12.22",
+   "src": "metr.org",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "image": "https://metr.org/assets/images/anthropic-control-assessment/share-card.png"
+  },
+  {
+   "cat": "llm",
+   "kind": "모델 · 제한 공개",
+   "title": "GPT-Ada: 미공개 최상위 모델을 일부 파트너에 먼저 연다",
+   "summary": "OpenAI가 아직 일반 공개하지 않은 프런티어 모델 GPT-Ada를 선별된 기업·연구소가 먼저 쓰게 하는 Voyager 프로그램을 발표했고, 반도체 설계와 커널 프로그래밍에서 강한 결과를 냈다고 소개했습니다. AI 연구 능력을 재는 Vals RSI 지수에서 최고 점수를 냈다고 했지만 구체 수치와 외부 기관의 정렬 평가는 아직 공개되지 않았습니다.",
+   "metric": {
+    "v": "1위",
+    "l": "Vals RSI 지수(OpenAI 발표, 수치 비공개)"
+   },
+   "signal": "TechCrunch·The Next Web·Axios 등 보도",
+   "date": "12.21",
+   "src": "techcrunch.com",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
   },
   {
    "cat": "agent",
@@ -79,18 +124,105 @@
    "url": "https://artificialanalysis.ai/articles/gemini-helium"
   },
   {
-   "cat": "llm",
-   "kind": "모델 · 제한 공개",
-   "title": "GPT-Ada: 미공개 최상위 모델을 일부 파트너에 먼저 연다",
-   "summary": "OpenAI가 아직 일반 공개하지 않은 프런티어 모델 GPT-Ada를 선별된 기업·연구소가 먼저 쓰게 하는 Voyager 프로그램을 발표했고, 반도체 설계와 커널 프로그래밍에서 강한 결과를 냈다고 소개했습니다. AI 연구 능력을 재는 Vals RSI 지수에서 최고 점수를 냈다고 했지만 구체 수치와 외부 기관의 정렬 평가는 아직 공개되지 않았습니다.",
+   "cat": "agent",
+   "kind": "안전성 · 공식 발표",
+   "title": "OpenAI: 모델을 돌리는 모든 연구에 ‘안전 논증’ 승인 필수",
+   "summary": "OpenAI가 모델 추론을 쓰는 모든 연구 작업은 왜 안전한지 적은 문서(세이프티 케이스)를 승인받아야 돌릴 수 있게 했고, 미공개 내부 모델 IM2의 사례를 일부 가려 공개했습니다. 9~11월 주요 학습 실행이 41번 멈췄는데 33번은 감시·통제 장치 고장, 8번은 모델 행동 조사 때문이었고, 대규모 에이전트 무리 연구는 약 6주 중단 뒤 64개부터 단계적으로 재개됐습니다.",
    "metric": {
-    "v": "1위",
-    "l": "Vals RSI 지수(OpenAI 발표, 수치 비공개)"
+    "v": "41회",
+    "l": "9~11월 주요 학습 실행 일시정지"
    },
-   "signal": "TechCrunch·The Next Web·Axios 등 보도",
-   "date": "12.21",
-   "src": "techcrunch.com",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+   "bars": [
+    [
+     "통제 장치 고장",
+     33
+    ],
+    [
+     "모델 행동 조사",
+     8
+    ]
+   ],
+   "barsLabel": "일시정지 원인(건)",
+   "me": 0,
+   "signal": "The Next Web·Unite.AI 등 보도 · EIM1 사고 직후 공개",
+   "date": "12.22",
+   "src": "openai.com",
+   "url": "https://openai.com/index/openai-safety-cases-update/"
+  },
+  {
+   "cat": "open",
+   "kind": "모델",
+   "title": "Kimi K3.2 Flash: Pro급 점수를 싼값에, 대신 토큰은 3.4배",
+   "summary": "Moonshot이 첫 Flash 모델 Kimi K3.2 Flash를 100만 토큰 문맥과 이미지·영상 입력을 갖춰 입력 100만 토큰당 0.3달러·출력 1.2달러에 내놨고, 가중치는 몇 주 안에 공개할 예정입니다. Artificial Analysis 지능 지수는 43으로 상위 모델 K3.1 Pro와 같았지만, 과제당 평균 약 27만 7천 출력 토큰을 써 K3.1 Pro의 약 3.4배를 소모했습니다.",
+   "metric": {
+    "v": "43",
+    "l": "AA Intelligence Index v5.1"
+   },
+   "bars": [
+    [
+     "Kimi K3.2 Flash",
+     43
+    ],
+    [
+     "K3.1 Pro",
+     43
+    ],
+    [
+     "DeepSeek V4.1 Flash 1214",
+     38
+    ]
+   ],
+   "barsLabel": "AA Intelligence Index v5.1",
+   "me": 0,
+   "signal": "The Decoder·OfficeChai 등 보도 · 오픈 모델 중 Arena 상위권",
+   "date": "12.22",
+   "src": "the-decoder.com",
+   "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
+  },
+  {
+   "cat": "research",
+   "kind": "연구 조직 · 성과",
+   "title": "Mistral Discovery: 1달러로 IMO 만점, 과학용 오픈 모델 팀 출범",
+   "summary": "Mistral이 물리·화학·수학 분야 과학자와 AI 연구자를 묶은 연구팀 Mistral Discovery를 만들고 CNRS·INRIA·CERN과 협력한다고 밝혔습니다. 자체 측정에서 Mistral 5 Flash는 IMO 2026에서 42점 만점을 1달러 미만 비용으로 받았고(같은 만점의 Claude Fable 5는 51달러), 12월 Putnam에서는 12문제 중 11문제를 풀었습니다.",
+   "metric": {
+    "v": "42/42",
+    "l": "IMO 2026 (Mistral 5 Flash, 1달러 미만)"
+   },
+   "signal": "Unite.AI·OfficeChai 등 보도 · 회사 자체 수치",
+   "date": "12.22",
+   "src": "mistral.ai",
+   "url": "https://mistral.ai/news/mistral-discovery/",
+   "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png"
+  },
+  {
+   "cat": "agent",
+   "kind": "보안 · 연구",
+   "title": "DeepMind: 에이전트 행동을 실행 전에 거르는 보안 감독 에이전트",
+   "summary": "Google DeepMind가 코딩 에이전트의 행동을 실행 직전에 검사하는 보안 감독 에이전트를 소개했는데, 규칙 기반 코드와 Open Source Insights 같은 도구로 대부분을 거르고 애매한 경우에만 모델 추론을 씁니다. Gray Swan 레드팀 시험에서 Gemini 3.8 Flash 에이전트의 간접 프롬프트 주입 성공률을 기존 방어 대비 약 3분의 1로 낮췄고, 내부 실사용 행동의 약 99%는 멈춤 없이 통과했습니다.",
+   "metric": {
+    "v": "0.445%",
+    "l": "프롬프트 주입 성공률(기존 방어 0.999%)"
+   },
+   "bars": [
+    [
+     "방어 없음",
+     1.287
+    ],
+    [
+     "기존 방어",
+     0.999
+    ],
+    [
+     "감독 에이전트 추가",
+     0.445
+    ]
+   ],
+   "barsLabel": "간접 프롬프트 주입 성공률(%)",
+   "me": 2,
+   "signal": "공식 블로그·백서 공개 · 에이전트 보안 매체 다수 보도",
+   "date": "12.22",
+   "src": "blog.google",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
   },
   {
    "cat": "research",
@@ -135,6 +267,37 @@
    "date": "12.17",
    "src": "mistral.ai",
    "url": "https://mistral.ai/news/mistral-5/"
+  },
+  {
+   "cat": "open",
+   "kind": "모델",
+   "title": "INTELLECT-4: 스스로 문맥을 접으며 일하는 284B 오픈 모델",
+   "summary": "Prime Intellect가 DeepSeek-V4-Flash를 바탕으로 후속 학습한 284B(활성 13B) MoE 모델 INTELLECT-4를 가중치와 학습 스택까지 공개했습니다. 파이썬 커널에서 코드로 도구를 부르고 하위 에이전트에 일을 나누며 자기 문맥을 압축하는 ‘재귀 언어 모델’로 학습돼, AutomationBench·APEX-Agents 같은 에이전트 평가에서 비교 대상 중 가장 높았습니다.",
+   "metric": {
+    "v": "64.3",
+    "l": "APEX-Agents 1.1 pass@1"
+   },
+   "bars": [
+    [
+     "AutomationBench",
+     74.5
+    ],
+    [
+     "Terminal-Bench 2.1",
+     81.0
+    ],
+    [
+     "HLE-Diamond",
+     68.3
+    ]
+   ],
+   "barsLabel": "INTELLECT-4 주요 점수",
+   "me": 0,
+   "signal": "HF 일간 논문 상위 · OpenRouter 저가 제공",
+   "date": "12.18",
+   "src": "primeintellect.ai",
+   "url": "https://www.primeintellect.ai/blog/intellect-4",
+   "image": "https://www.primeintellect.ai/blog/intellect-4/cover-v2.jpg?v=c78862cbe20d"
   },
   {
    "cat": "open",
@@ -217,6 +380,32 @@
    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
   },
   {
+   "cat": "research",
+   "kind": "벤치마크 · 논문",
+   "title": "ARC-AGI-3D: 추상 목표를 3D 공간에서 수행하기, 사람 88% 대 AI 46%",
+   "summary": "12개 물리 시뮬레이션 3D 장면, 48개 과제를 일반 지시와 추상 지시 두 가지로 내 에이전트가 목표를 스스로 풀어 행동하는지 재는 벤치마크입니다. 의사결정만 떼어 본 트랙에서 가장 잘한 에이전트가 96개 변형 중 44개(45.8%)를 풀어 사람(88.1%)의 절반 수준이었고, 돌발 상황 과제는 240개 중 4개만 해결했습니다.",
+   "metric": {
+    "v": "45.8%",
+    "l": "최고 에이전트 해결률 (사람 88.1%)"
+   },
+   "bars": [
+    [
+     "사람",
+     88.1
+    ],
+    [
+     "최고 에이전트",
+     45.8
+    ]
+   ],
+   "barsLabel": "High-Level 트랙 해결률(%)",
+   "me": 1,
+   "signal": "HF 일간 논문 12.20~21 연속 1~2위",
+   "date": "12.18",
+   "src": "huggingface.co",
+   "url": "https://huggingface.co/papers/2612.28817"
+  },
+  {
    "cat": "llm",
    "kind": "모델 · 음성",
    "title": "GPT-Live-1.2: 말하면서 카메라 화면까지 본다",
@@ -241,6 +430,32 @@
    "date": "12.18",
    "src": "openai.com",
    "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+  },
+  {
+   "cat": "open",
+   "kind": "오픈 웨이트 모델",
+   "title": "DeepSeek V4.1-Flash-1214, 컴퓨터 조작 강화판 공개",
+   "summary": "DeepSeek이 V4.1 Flash의 12월 체크포인트를 MIT 라이선스로 공개하며 화면 조작과 코딩, 병렬 도구 호출을 손봤습니다. 자체 수치는 Terminal-Bench 4.1 61.1, OSWorld 83.3이지만 Artificial Analysis 재측정은 53%로 더 낮게 나왔습니다.",
+   "metric": {
+    "v": "83.3",
+    "l": "OSWorld V2.1 (자체 발표)"
+   },
+   "bars": [
+    [
+     "DeepSeek 발표",
+     61.1
+    ],
+    [
+     "AA 재측정",
+     53
+    ]
+   ],
+   "barsLabel": "Terminal-Bench 4.1",
+   "me": 0,
+   "signal": "오픈 웨이트 2위(AA 지수 41) · 매체 다수 보도",
+   "date": "12.14",
+   "src": "explainx.ai",
+   "url": "https://explainx.ai/blog/deepseek-v4-1-flash-1214-terminal-bench-4-1-61-open-weights-computer-use-parallel-tool-calls-december-2026"
   },
   {
    "cat": "agent",
@@ -271,178 +486,6 @@
    "date": "12.18",
    "src": "thinkingmachines.ai",
    "url": "https://thinkingmachines.ai/news/tinkerbench/"
-  },
-  {
-   "cat": "open",
-   "kind": "오픈 웨이트 모델",
-   "title": "DeepSeek V4.1-Flash-1214, 컴퓨터 조작 강화판 공개",
-   "summary": "DeepSeek이 V4.1 Flash의 12월 체크포인트를 MIT 라이선스로 공개하며 화면 조작과 코딩, 병렬 도구 호출을 손봤습니다. 자체 수치는 Terminal-Bench 4.1 61.1, OSWorld 83.3이지만 Artificial Analysis 재측정은 53%로 더 낮게 나왔습니다.",
-   "metric": {
-    "v": "83.3",
-    "l": "OSWorld V2.1 (자체 발표)"
-   },
-   "bars": [
-    [
-     "DeepSeek 발표",
-     61.1
-    ],
-    [
-     "AA 재측정",
-     53
-    ]
-   ],
-   "barsLabel": "Terminal-Bench 4.1",
-   "me": 0,
-   "signal": "오픈 웨이트 2위(AA 지수 41) · 매체 다수 보도",
-   "date": "12.14",
-   "src": "explainx.ai",
-   "url": "https://explainx.ai/blog/deepseek-v4-1-flash-1214-terminal-bench-4-1-61-open-weights-computer-use-parallel-tool-calls-december-2026"
-  },
-  {
-   "cat": "open",
-   "kind": "오픈 웨이트 모델",
-   "title": "Matilda Quokka 1: 두 Qwen을 이어 붙인 40B 모델",
-   "summary": "호주 Maincode가 서로 다른 Qwen 27B 두 개의 앞쪽·뒤쪽 층을 새로 학습한 연결 층으로 이어 96층 39.1B 밀집 모델을 만들어 오픈 웨이트로 냈습니다. 기반 단계에 MI355X로 약 8,800 GPU시간만 써 처음부터 사전학습하는 것보다 수백 배 적게 들었고, SWE-bench Verified 73.8% 등 같은 급 Qwen과 비슷하거나 앞선 점수를 보였습니다.",
-   "metric": {
-    "v": "8,800",
-    "l": "기반 단계 GPU시간 (MI355X)"
-   },
-   "bars": [
-    [
-     "Quokka 1",
-     88.1
-    ],
-    [
-     "Qwen3.8-27B",
-     87.1
-    ],
-    [
-     "Qwen3.6-27B",
-     86.0
-    ]
-   ],
-   "barsLabel": "24개 벤치마크 평균",
-   "me": 0,
-   "signal": "AI Weekly·MindStudio 등 해설 · 레이어 접합 방식 화제",
-   "date": "12.18",
-   "src": "mindstudio.ai",
-   "url": "https://www.mindstudio.ai/blog/matilda-quokka-1-40b-retrofit-transformer/"
-  },
-  {
-   "cat": "agent",
-   "kind": "논문",
-   "title": "에이전트를 늘리면 무엇을 사나: 단일 에이전트의 반격",
-   "summary": "Google Cloud AI Research와 케임브리지 연구진이 같은 연산 예산에서 단일·다중 에이전트 구조를 SWE-bench Lite·WideSearch 등으로 비교했더니, Sonnet 5·Gemini 3.8 Flash 같은 최신 모델에선 잘 다듬은 에이전트 하나가 모든 팀 구성과 같거나 나았습니다. 다중 에이전트는 Sonnet 4.6·Qwen3-235B처럼 약한 모델에서만 앞섰고, 연구진은 팀을 짜기 전에 단일 에이전트부터 최적화하라고 권합니다.",
-   "metric": {
-    "v": "최대 3배",
-    "l": "단일 에이전트의 비용·지연 절감"
-   },
-   "signal": "The Decoder 보도 · X에서 연구자들 공유",
-   "date": "12.17",
-   "src": "the-decoder.com",
-   "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/"
-  },
-  {
-   "cat": "research",
-   "kind": "연구 · 공개 카탈로그",
-   "title": "Claude Conjectures: 에이전트가 찾은 생물학 가설 270개",
-   "summary": "Anthropic이 수천 개의 Claude 에이전트를 두 달간 공개 DNA·단백질 데이터에 돌려 얻은 후보 중 사람이 고른 270개 가설을 카탈로그로 공개했습니다. 아직 동료 검토 전이고 자체 실험실에서 예비 근거를 얻은 것은 4개뿐이라, 외부 검증을 위한 연구 지원금도 함께 내걸었습니다.",
-   "metric": {
-    "v": "270",
-    "l": "공개된 생물학 가설 수"
-   },
-   "signal": "SiliconANGLE·The Verge 등 보도 · 커뮤니티 논쟁",
-   "date": "12.17",
-   "src": "anthropic.com",
-   "url": "https://www.anthropic.com/conjectures"
-  },
-  {
-   "cat": "research",
-   "kind": "언어 · 형식 검증",
-   "title": "Rattle: AI가 쓴 코드를 x86 기계어까지 증명하는 언어",
-   "summary": "Anthropic이 Rust와 비슷한 문법에 의존 타입과 자체 증명 보조기를 붙인 연구용 언어 Rattle을 Apache 2.0으로 공개했습니다. 컴파일러가 x86으로 내릴 때 의미가 보존됨을 스스로 증명하지만, 그 바탕인 x86·Linux 형식 모델은 실제 하드웨어와의 일치가 증명이 아니라 시험으로만 확인됐습니다.",
-   "metric": {
-    "v": "1.5×",
-    "l": "zlib 데모 속도(libdeflate 대비, 예비)"
-   },
-   "signal": "Hacker News 상위 · GitHub 별 2,600개+",
-   "date": "12.17",
-   "src": "hackernoon.com",
-   "url": "https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes"
-  },
-  {
-   "cat": "agent",
-   "kind": "에이전트",
-   "title": "Gemini Agent: 격리 VM에서 백그라운드로 일하는 앱 에이전트",
-   "summary": "Google이 Gemini 앱에 Agent 탭을 열고, Gmail·캘린더·드라이브를 오가며 여러 단계 작업을 하는 에이전트를 무료로 내놨습니다. 웹 작업은 Google Cloud의 하드웨어 격리 가상 머신에서 돌고, 결제처럼 중요한 행동 전에는 사용자 승인을 받습니다.",
-   "metric": {
-    "v": "4개국",
-    "l": "첫 출시(미국·캐나다·호주·한국)"
-   },
-   "signal": "9to5Google·AlphaSignal 등 보도 · 높은 관심",
-   "date": "12.14",
-   "src": "blog.google",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
-  },
-  {
-   "cat": "llm",
-   "kind": "모델 · 실시간 상호작용",
-   "title": "Inkling Interaction: 대화하면서 도구를 돌리는 전이중 모델",
-   "summary": "Thinking Machines Lab이 음성·영상·화면을 실시간으로 받으며 말하는 도중에도 갈래를 나눠 도구 호출과 백그라운드 작업을 진행하는 모델을 미국에서 무료 미리보기로 열었습니다. 오디오 토큰 속도를 20Hz에서 10Hz로 낮춰 추론 비용을 줄였고, 자체 표에서 음성 대 음성 지수가 경쟁 모델보다 조금 높았습니다.",
-   "metric": {
-    "v": "87.4",
-    "l": "AA Speech-to-Speech 지수(백엔드 포함)"
-   },
-   "bars": [
-    [
-     "Inkling Interaction",
-     87.4
-    ],
-    [
-     "Gemini 4 Live",
-     86.6
-    ],
-    [
-     "GPT-Live-1 + Astra",
-     83.6
-    ]
-   ],
-   "barsLabel": "AA Speech-to-Speech",
-   "me": 0,
-   "signal": "다수 매체 비교 보도 · 공개 플레이그라운드",
-   "date": "12.17",
-   "src": "thinkingmachines.ai",
-   "url": "https://thinkingmachines.ai/news/inkling-interaction/"
-  },
-  {
-   "cat": "llm",
-   "kind": "모델",
-   "title": "Gemini Titanium: 보안 특화 Gemini, 제한 공개",
-   "summary": "Google이 취약점 발견·익스플로잇·패치·리버스 엔지니어링 등 7개 보안 영역을 학습시킨 모델을 검증된 파트너에게만 열었습니다. 자체 수치로 ExploitBench PLUS에서 기존 프런티어 모델들을 크게 앞섰고, Chrome 팀은 이 모델로 알려지지 않은 취약점 140개를 찾았다고 밝혔습니다.",
-   "metric": {
-    "v": "63.5%",
-    "l": "ExploitBench PLUS"
-   },
-   "bars": [
-    [
-     "Gemini Titanium",
-     63.5
-    ],
-    [
-     "GPT-6.2 Astra",
-     40.4
-    ],
-    [
-     "Mythos 5.2",
-     36.5
-    ]
-   ],
-   "barsLabel": "ExploitBench PLUS (Google 발표)",
-   "me": 0,
-   "signal": "CNBC·SiliconANGLE 등 다수 보도",
-   "date": "12.16",
-   "src": "blog.google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
   }
  ]
 }
