@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T07:30:00+09:00",
- "window": "2026-12-13 ~ 2026-12-23",
+ "updated": "2026-12-24T07:30:00+09:00",
+ "window": "2026-12-14 ~ 2026-12-24",
  "items": [
   {
    "cat": "llm",
@@ -122,6 +122,37 @@
    "date": "12.18",
    "src": "artificialanalysis.ai",
    "url": "https://artificialanalysis.ai/articles/gemini-helium"
+  },
+  {
+   "cat": "llm",
+   "kind": "모델",
+   "title": "GPT-6.2 Cyber: 소스 없이 바이너리에서 익스플로잇 찾고 패치까지",
+   "summary": "OpenAI가 공격형 보안 테스트 권한이 있는 Daybreak Red 고객에게 GPT-6.2 Cyber를 열었습니다. 소스 코드가 없는 컴파일된 소프트웨어·펌웨어에서 취약점을 익스플로잇으로 만들고, 고친 패치가 버티는지까지 확인하며, 실행 환경이 없으면 에뮬레이터를 직접 짜서 쓰기도 했다고 밝혔습니다.",
+   "metric": {
+    "v": "82.7%",
+    "l": "ExploitBench Plus (크롬 취약점→코드 실행)"
+   },
+   "bars": [
+    [
+     "GPT-6.2 Cyber",
+     82.7
+    ],
+    [
+     "Gemini Titanium",
+     63.5
+    ],
+    [
+     "Claude Mythos 5.2",
+     36.5
+    ]
+   ],
+   "barsLabel": "ExploitBench Plus",
+   "me": 0,
+   "signal": "ASLR·카나리 켜도 성공률 2.9%p만 하락(전작 13.7%p) · 보안 매체 다수 보도",
+   "date": "12.21",
+   "src": "siliconangle.com",
+   "url": "https://siliconangle.com/2026/12/21/openai-launches-gpt-6-2-cyber-to-find-exploits-and-patch-the-bugs-behind-them/",
+   "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/gpt62cyber.png"
   },
   {
    "cat": "agent",
@@ -327,6 +358,20 @@
   },
   {
    "cat": "agent",
+   "kind": "논문",
+   "title": "MiniSkydive: 말하는 도중에도 화면을 조작하는 오픈 에이전트",
+   "summary": "난징대 연구진이 음성·화면 인식과 행동 실행을 분리해, 사용자가 말을 끝내기 전에도 컴퓨터를 조작하고 끼어들기에 반응하는 전이중(full-duplex) 에이전트를 추가 학습 없이 구성했습니다. 빠른 GUI 조작(시스템 1)과 필요할 때만 켜는 숙고형 계획(시스템 2)이 같은 문맥을 공유하는 구조입니다.",
+   "metric": {
+    "v": "−18.4%",
+    "l": "OSWorld-Verified 동급 성능에 필요한 단계 수"
+   },
+   "signal": "Hugging Face 12월 23일 일간 논문 상위권",
+   "date": "12.21",
+   "src": "huggingface.co",
+   "url": "https://huggingface.co/papers/2612.35593"
+  },
+  {
+   "cat": "agent",
    "kind": "연구 · 코딩 에이전트",
    "title": "OpenAI 모델, 처음 보는 Etched 칩 커널을 28시간 만에 최적화",
    "summary": "OpenAI 모델이 학습 데이터에 없던 Etched 칩의 문서만 보고 Kimi-K3용 어텐션 커널을 짜고 다듬어, 추정 성능 한계의 97%에 도달했습니다. DeepSeek-V3.1 디코드 처리량도 동시 요청 256에서 116% 올랐고, 결과는 기준 구현과 코사인 유사도 0.999 이상으로 맞았습니다.",
@@ -430,62 +475,6 @@
    "date": "12.18",
    "src": "openai.com",
    "url": "https://openai.com/index/introducing-gpt-live-1-2/"
-  },
-  {
-   "cat": "open",
-   "kind": "오픈 웨이트 모델",
-   "title": "DeepSeek V4.1-Flash-1214, 컴퓨터 조작 강화판 공개",
-   "summary": "DeepSeek이 V4.1 Flash의 12월 체크포인트를 MIT 라이선스로 공개하며 화면 조작과 코딩, 병렬 도구 호출을 손봤습니다. 자체 수치는 Terminal-Bench 4.1 61.1, OSWorld 83.3이지만 Artificial Analysis 재측정은 53%로 더 낮게 나왔습니다.",
-   "metric": {
-    "v": "83.3",
-    "l": "OSWorld V2.1 (자체 발표)"
-   },
-   "bars": [
-    [
-     "DeepSeek 발표",
-     61.1
-    ],
-    [
-     "AA 재측정",
-     53
-    ]
-   ],
-   "barsLabel": "Terminal-Bench 4.1",
-   "me": 0,
-   "signal": "오픈 웨이트 2위(AA 지수 41) · 매체 다수 보도",
-   "date": "12.14",
-   "src": "explainx.ai",
-   "url": "https://explainx.ai/blog/deepseek-v4-1-flash-1214-terminal-bench-4-1-61-open-weights-computer-use-parallel-tool-calls-december-2026"
-  },
-  {
-   "cat": "agent",
-   "kind": "벤치마크",
-   "title": "TinkerBench: 에이전트가 모델 미세조정을 처음부터 끝까지",
-   "summary": "Thinking Machines Lab이 에이전트가 250달러 예산 안에서 작은 모델을 스스로 미세조정해 과제 성능을 끌어올리는지 재는 20개 과제 벤치마크를 공개했습니다. 최상위 에이전트는 성능을 평균 약 30% 높이면서 프런티어 모델 추론비의 약 1% 수준으로 도는 모델을 만들어 냈습니다.",
-   "metric": {
-    "v": "31.4",
-    "l": "Pareto lift (GPT-6.3 Astra, 100점 만점)"
-   },
-   "bars": [
-    [
-     "GPT-6.3 Astra",
-     31.4
-    ],
-    [
-     "Fable 5.2",
-     28.7
-    ],
-    [
-     "Opus 5.5",
-     26.9
-    ]
-   ],
-   "barsLabel": "TinkerBench Pareto lift",
-   "me": 0,
-   "signal": "Artificial Analysis 협업 · AlphaSignal 등 소개",
-   "date": "12.18",
-   "src": "thinkingmachines.ai",
-   "url": "https://thinkingmachines.ai/news/tinkerbench/"
   }
  ]
 }
