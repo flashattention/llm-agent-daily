@@ -180,9 +180,10 @@ if(gl){const mk=(ty,src)=>{const o=gl.createShader(ty);gl.shaderSource(o,src);gl
 /* ---------- wordmark dots → stars ---------- */
 const dc=document.getElementById('dots'),cx=dc.getContext('2d');let W=0,H=0,DPR=1,D=[],EDGES=[];const word=document.getElementById('word');
 function rnd(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)}
-function sample(){const r=word.getBoundingClientRect();const fs=parseFloat(getComputedStyle(word).fontSize);const oc=document.createElement('canvas');oc.width=Math.ceil(W);oc.height=Math.ceil(H);const o=oc.getContext('2d');
+/* measure as if scrolled to top, without moving the page: mobile address-bar collapse fires resize mid-scroll */
+function sample(){const sy=scrollY,wr=word.getBoundingClientRect(),r={left:wr.left,top:wr.top+sy,width:wr.width,height:wr.height};const fs=parseFloat(getComputedStyle(word).fontSize);const oc=document.createElement('canvas');oc.width=Math.ceil(W);oc.height=Math.ceil(H);const o=oc.getContext('2d');
  o.fillStyle='#fff';o.textAlign='center';o.textBaseline='middle';o.font=`400 ${fs}px "Geist Pixel Circle", monospace`;try{o.letterSpacing=getComputedStyle(word).letterSpacing}catch(e){}
- const sy=scrollY;[...word.children].forEach(sp=>{const b=sp.getBoundingClientRect();o.fillText(sp.textContent,b.left+b.width/2,b.top+b.height/2+0)});
+ [...word.children].forEach(sp=>{const b=sp.getBoundingClientRect();o.fillText(sp.textContent,b.left+b.width/2,b.top+sy+b.height/2)});
  const step=Math.max(2,Math.round(fs/24));const x0=Math.max(0,r.left-20),y0=Math.max(0,r.top-20),w=Math.min(W-x0,r.width+40),h=Math.min(H-y0,r.height+40);if(w<=0||h<=0)return{pts:[],r:1};
  const img=o.getImageData(x0,y0,w,h);const pts=[];for(let y=0;y<img.height;y+=step)for(let x=0;x<img.width;x+=step){if(img.data[(y*img.width+x)*4+3]>140)pts.push([x+x0,y+y0])}return{pts,r:step*.55}}
 function build(){const {pts,r}=sample();const extra=Math.min(1200,Math.max(500,Math.round(pts.length*.35)));D=[];
@@ -207,8 +208,8 @@ function frame(now){const t=RM?0:(now-t0)/1000;PS+=(P-PS)*(RM?1:.09);const s=PS;
  if(!RM){const st=(t*.2)%1;if(st<.12){const k=st/.12;const sx=W*(.15+.6*((Math.floor(t*.2)*.37)%1)),sy=H*.12;const x=sx+k*W*.25,y=sy+k*H*.12;const gr=cx.createLinearGradient(x,y,x-90,y-42);gr.addColorStop(0,'rgba(255,255,255,.9)');gr.addColorStop(1,'rgba(255,255,255,0)');cx.strokeStyle=gr;cx.lineWidth=1.5;cx.beginPath();cx.moveTo(x,y);cx.lineTo(x-90,y-42);cx.stroke()}}
  const f=1-ss(.02,.12,s);['trust','sub','cta1','stats'].forEach((id,i)=>{const e=document.getElementById(id);if(!e)return;if(s>.005){e.style.animation='none';e.style.filter='none'}e.style.opacity=f;e.style.pointerEvents=f<.2?'none':''});word.style.opacity=1-ss(.004,.03,s);
  if(!RM||Math.abs(P-PS)>.001)requestAnimationFrame(frame)}
-let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{const y=scrollY;scrollTo(0,0);size();scrollTo(0,y);if(RM)requestAnimationFrame(frame)},150)});
-(document.fonts?document.fonts.load('400 80px "Geist Pixel Circle"'):Promise.resolve()).then(()=>{const y=scrollY;scrollTo(0,0);size();scrollTo(0,y);requestAnimationFrame(frame)});
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{size();if(RM)requestAnimationFrame(frame)},150)});
+(document.fonts?document.fonts.load('400 80px "Geist Pixel Circle"'):Promise.resolve()).then(()=>{size();requestAnimationFrame(frame)});
 addEventListener('scroll',()=>{if(RM)requestAnimationFrame(frame)},{passive:true});
 </script>
 </body>
