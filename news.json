@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T07:30:00+09:00",
- "window": "2026-12-14 ~ 2026-12-24",
+ "updated": "2026-12-25T07:30:00+09:00",
+ "window": "2026-12-15 ~ 2026-12-25",
  "items": [
   {
    "cat": "llm",
@@ -124,6 +124,32 @@
    "url": "https://artificialanalysis.ai/articles/gemini-helium"
   },
   {
+   "cat": "open",
+   "kind": "모델 · 오픈 웨이트",
+   "title": "GLM-5.4 가중치 공개: 레이어를 두 번 도는 754B 루프 트랜스포머",
+   "summary": "Z.ai가 11월 API로 먼저 내놓았던 GLM-5.4의 가중치를 공개했는데, 78개 물리 레이어 중 가운데 28개를 두 번 반복해 유효 깊이 106층을 만드는 첫 루프 구조 플래그십입니다. 두 번째 패스는 128토큰 슬라이딩 윈도와 첫 패스의 희소 선택을 재사용해 KV 캐시가 두 배로 늘지 않게 했고, 독립 벤치마크는 아직 없으며 매출 10억 달러 이상 서비스 사업자에게는 보안 심사를 요구하는 자체 라이선스입니다.",
+   "metric": {
+    "v": "754B",
+    "l": "총 파라미터 (토큰당 전문가 8+1개 활성)"
+   },
+   "bars": [
+    [
+     "물리 레이어",
+     78
+    ],
+    [
+     "유효 레이어(루프 후)",
+     106
+    ]
+   ],
+   "barsLabel": "레이어 수",
+   "me": 1,
+   "signal": "vLLM·SGLang 당일 지원 · DEV·Remio 등 구조 해설 다수",
+   "date": "12.23",
+   "src": "flaviocopes.com",
+   "url": "https://flaviocopes.com/glm-5-4"
+  },
+  {
    "cat": "llm",
    "kind": "모델",
    "title": "GPT-6.2 Cyber: 소스 없이 바이너리에서 익스플로잇 찾고 패치까지",
@@ -179,6 +205,37 @@
    "date": "12.22",
    "src": "openai.com",
    "url": "https://openai.com/index/openai-safety-cases-update/"
+  },
+  {
+   "cat": "agent",
+   "kind": "보안 · 실적 보고",
+   "title": "Anthropic OSS Scanner: 오픈소스 취약점 2만 1천여 건 패치로 이어져",
+   "summary": "Anthropic이 무료 취약점 스캐너를 594개 오픈소스 프로젝트에 돌린 두 달 성과를 공개했는데, 보낸 보고 85,077건 가운데 약 25%가 실제 패치로 이어졌고 고·치명 등급만 보면 36%가 고쳐졌습니다. 외부 전문가 표본 검토에서는 고·치명 발견 100건 중 99건이 공개 기준을 충족했으며, 들어간 API 비용은 약 870만 달러(보고 한 건당 79달러)로 추산됐습니다.",
+   "metric": {
+    "v": "21,337건",
+    "l": "메인테이너가 패치한 스캐너 보고"
+   },
+   "bars": [
+    [
+     "전체 보고 패치율",
+     25
+    ],
+    [
+     "고·치명 패치율",
+     36
+    ],
+    [
+     "전문가 검토 적합률",
+     99
+    ]
+   ],
+   "barsLabel": "비율(%)",
+   "me": 2,
+   "signal": "SecurityWeek·The New Stack·Unite.AI 등 보도",
+   "date": "12.22",
+   "src": "anthropic.com",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "image": "https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg"
   },
   {
    "cat": "open",
@@ -257,6 +314,20 @@
   },
   {
    "cat": "research",
+   "kind": "연구 · 형식 검증",
+   "title": "Claude가 쓴 양자 위상수학 정리 385개, Lean 7,700만 줄",
+   "summary": "Anthropic이 Claude로 양자 위상수학의 주요 정리 385개를 기계 검증 가능한 Lean 코드 약 7,700만 줄로 옮긴 ‘골든 라이브러리’ 작업과 그 도구를 공개했습니다. 같은 도구로 다른 형식 수학 라이브러리 11곳을 훑어 치명·중대 오류 의심 사례 3,916건을 표시했지만, 이 수치는 아직 사람이 확인하지 않은 값입니다.",
+   "metric": {
+    "v": "385개",
+    "l": "Lean으로 형식화한 양자 위상수학 주요 정리"
+   },
+   "signal": "공식 연구 글 · AI 뉴스 집계 다수 소개",
+   "date": "12.23",
+   "src": "anthropic.com",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+  },
+  {
+   "cat": "research",
    "kind": "수학 · 형식 검증",
    "title": "OpenAI, 버치–스위너턴다이어 ‘랭크 추측’ 증명 주장",
    "summary": "OpenAI가 모델이 만든 원고와 Lean 형식화를 공개하며, 유리수 위 모든 타원곡선에서 랭크가 L-함수의 s=1 영점 차수와 같다는 BSD 추측의 랭크 부분을 증명했다고 밝혔습니다. 계수까지 맞추는 완전한 BSD 공식은 주장하지 않았고, 저장소 스스로 ‘다듬지 않은 연구 데이터’라 부를 만큼 수학계의 독립 검증은 아직입니다.",
@@ -300,6 +371,36 @@
    "url": "https://mistral.ai/news/mistral-5/"
   },
   {
+   "cat": "research",
+   "kind": "모델 · 논문",
+   "title": "NVIDIA Dory2.0 4B: 루프 횟수로 연산·정확도를 고르는 소형 모델",
+   "summary": "NVIDIA가 같은 블록을 토큰마다 1~4번 반복해 하나의 체크포인트로 연산량과 정확도를 맞바꾸는 4B 루프 언어 모델 Dory2.0을 공개했습니다. 루프를 더 돈 자기 자신이 덜 돈 자신의 출력을 토큰 단위로 채점하는 ‘깊이 증류’로 별도 교사나 정답 없이 1루프 성능을 끌어올렸고, 1루프로 초안을 쓰고 4루프로 검증하는 자기 투기적 디코딩으로 최대 1.78배 빨라졌습니다.",
+   "metric": {
+    "v": "94.6",
+    "l": "AIME25 (4루프, 1루프는 74.8)"
+   },
+   "bars": [
+    [
+     "1루프",
+     43.3
+    ],
+    [
+     "2루프",
+     55.0
+    ],
+    [
+     "4루프",
+     58.6
+    ]
+   ],
+   "barsLabel": "13개 벤치마크 평균",
+   "me": 2,
+   "signal": "루프 트랜스포머 화제 속 공개 · 커뮤니티·뉴스 집계 다수 소개",
+   "date": "12.22",
+   "src": "research.nvidia.com",
+   "url": "https://research.nvidia.com/labs/nemotron/dory2.0/"
+  },
+  {
    "cat": "open",
    "kind": "모델",
    "title": "INTELLECT-4: 스스로 문맥을 접으며 일하는 284B 오픈 모델",
@@ -331,32 +432,6 @@
    "image": "https://www.primeintellect.ai/blog/intellect-4/cover-v2.jpg?v=c78862cbe20d"
   },
   {
-   "cat": "open",
-   "kind": "모델 · 오픈 웨이트",
-   "title": "Muse Glimmer 1.5: 24GB GPU 한 장에서 도는 30B 에이전트 모델",
-   "summary": "Meta가 Apache 2.0 라이선스의 30B 밀집(dense) 모델 Muse Glimmer 1.5를 공개했고, 양자화 버전은 RTX 4090·5090 같은 24GB 카드 한 장에서 돌아갑니다. Artificial Analysis 지수는 31로 같은 체급의 Qwen 4(24)를 앞섰지만, 전체 점수는 대형 중국 오픈 모델보다 아래입니다.",
-   "metric": {
-    "v": "31",
-    "l": "AA Intelligence Index v5.1"
-   },
-   "bars": [
-    [
-     "Muse Glimmer 1.5",
-     31
-    ],
-    [
-     "Qwen 4",
-     24
-    ]
-   ],
-   "barsLabel": "AA Intelligence Index v5.1",
-   "me": 0,
-   "signal": "The Decoder·Wccftech·DEV 등 다수 보도 · 출시 직후",
-   "date": "12.18",
-   "src": "research.meta.ai",
-   "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
-  },
-  {
    "cat": "agent",
    "kind": "논문",
    "title": "MiniSkydive: 말하는 도중에도 화면을 조작하는 오픈 에이전트",
@@ -369,46 +444,6 @@
    "date": "12.21",
    "src": "huggingface.co",
    "url": "https://huggingface.co/papers/2612.35593"
-  },
-  {
-   "cat": "agent",
-   "kind": "연구 · 코딩 에이전트",
-   "title": "OpenAI 모델, 처음 보는 Etched 칩 커널을 28시간 만에 최적화",
-   "summary": "OpenAI 모델이 학습 데이터에 없던 Etched 칩의 문서만 보고 Kimi-K3용 어텐션 커널을 짜고 다듬어, 추정 성능 한계의 97%에 도달했습니다. DeepSeek-V3.1 디코드 처리량도 동시 요청 256에서 116% 올랐고, 결과는 기준 구현과 코사인 유사도 0.999 이상으로 맞았습니다.",
-   "metric": {
-    "v": "97%",
-    "l": "추정 루프라인 대비 성능(28시간)"
-   },
-   "signal": "Interesting Engineering·AlphaSignal 등 보도",
-   "date": "12.18",
-   "src": "interestingengineering.com",
-   "url": "https://interestingengineering.com/ai-robotics/openai-models-etched-chips-97-percent-roofline-28-hours"
-  },
-  {
-   "cat": "agent",
-   "kind": "연구 · 안전성",
-   "title": "OpenAI: 연구자도 Codex가 내린 결정을 절반만 안다",
-   "summary": "OpenAI가 내부 Codex 세션 약 15만 건과 연구자 94명 설문으로, 에이전트가 실험 설계 결정을 얼마나 혼자 내리는지 측정했습니다. 그런 결정은 4~11월 사이 16배 늘었지만, 가장 중요한 결정에 대한 연구자 정답률은 51%로 무작위(33%)보다 조금 높은 수준이었습니다.",
-   "metric": {
-    "v": "51%",
-    "l": "핵심 결정 파악 정답률"
-   },
-   "bars": [
-    [
-     "연구자 정답률",
-     51
-    ],
-    [
-     "무작위 추측",
-     33
-    ]
-   ],
-   "barsLabel": "에이전트 결정 파악(%)",
-   "me": 0,
-   "signal": "Interesting Engineering 등 보도 · 커뮤니티 확산",
-   "date": "12.18",
-   "src": "openai.com",
-   "url": "https://openai.com/index/human-oversight-of-ai-research/"
   },
   {
    "cat": "research",
@@ -449,32 +484,6 @@
    "date": "12.18",
    "src": "huggingface.co",
    "url": "https://huggingface.co/papers/2612.28817"
-  },
-  {
-   "cat": "llm",
-   "kind": "모델 · 음성",
-   "title": "GPT-Live-1.2: 말하면서 카메라 화면까지 본다",
-   "summary": "OpenAI의 전이중 음성 모델이 1.2에서 카메라·화면 공유 영상을 실시간으로 받게 됐고, 끼어들 때를 판단하고 화자를 구분하는 능력도 좋아졌습니다. API에는 응답 속도를 조절하는 speech_eagerness 옵션이 생겼고, 영상 공유는 분당 0.07달러입니다.",
-   "metric": {
-    "v": "94",
-    "l": "Full-Duplex-Bench 1.5 (OpenAI 발표)"
-   },
-   "bars": [
-    [
-     "GPT-Live-1.2",
-     94
-    ],
-    [
-     "GPT-Live-1.1",
-     60
-    ]
-   ],
-   "barsLabel": "Full-Duplex-Bench 1.5",
-   "me": 0,
-   "signal": "주요 매체 다수 보도 · 출시 직후",
-   "date": "12.18",
-   "src": "openai.com",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2/"
   }
  ]
 }
