@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T07:30:00+09:00",
- "window": "2026-12-15 ~ 2026-12-25",
+ "updated": "2026-12-26T07:30:00+09:00",
+ "window": "2026-12-16 ~ 2026-12-26",
  "items": [
   {
    "cat": "llm",
@@ -92,6 +92,36 @@
    "src": "interestingengineering.com",
    "url": "https://interestingengineering.com/ai-robotics/openai-eim1-agents-poetry-virtual-wedding",
    "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Untitled-Design-79.jpg"
+  },
+  {
+   "cat": "open",
+   "kind": "모델 · 오픈 웨이트",
+   "title": "Meta Muse Glimmer 1.5: 소비자 GPU 한 장에 도는 30B 코딩 에이전트",
+   "summary": "Meta가 30B 밀집(dense) 모델 Muse Glimmer 1.5를 Apache 2.0으로 공개했습니다. 상위 모델 Muse Wonder에서 증류하고 문맥을 100만 토큰으로 늘렸으며, 13개 전역 어텐션 층과 39개 슬라이딩 윈도 층을 섞어 4비트 약 22GiB로 RTX 4090급 카드에서도 돌아가고 Terminal-Bench 4.1은 0.5%에서 34.9%로 뛰었습니다.",
+   "metric": {
+    "v": "31",
+    "l": "AA 지능 지수 (40B 미만 오픈 모델 1위)"
+   },
+   "bars": [
+    [
+     "Glimmer 1.5",
+     31
+    ],
+    [
+     "Qwen4-35B-A3B",
+     24
+    ],
+    [
+     "Glimmer 1.0",
+     6
+    ]
+   ],
+   "barsLabel": "Artificial Analysis 지능 지수",
+   "me": 0,
+   "signal": "TNW·Raschka 등 분석 글 다수 · 로컬 LLM 커뮤니티 화제",
+   "date": "12.18",
+   "src": "sebastianraschka.com",
+   "url": "https://sebastianraschka.com/blog/2026/muse-glimmer-1-5-vs-qwen4.html"
   },
   {
    "cat": "llm",
@@ -268,6 +298,32 @@
    "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
   },
   {
+   "cat": "open",
+   "kind": "모델 · 오픈 웨이트",
+   "title": "Tencent Hy4.1 flash: 활성 12B로 OSWorld 74.9%",
+   "summary": "Tencent가 총 약 220B·토큰당 활성 약 12B인 MoE 모델 Hy4.1 flash의 가중치를 공개했고, 그중 약 64B는 n-그램 기반 ‘Engram’ 임베딩 표가 차지합니다. 100만 토큰 문맥과 이미지 입력을 지원하며 컴퓨터 조작 평가 OSWorld 2.1에서 이전 Hy4 flash보다 6.8%p 올랐지만, 일부 지식 벤치마크는 오히려 내려갔습니다.",
+   "metric": {
+    "v": "74.9%",
+    "l": "OSWorld 2.1 작업 성공률 (Tencent 발표)"
+   },
+   "bars": [
+    [
+     "Hy4.1 flash",
+     74.9
+    ],
+    [
+     "Hy4 flash",
+     68.1
+    ]
+   ],
+   "barsLabel": "OSWorld 2.1 (%)",
+   "me": 0,
+   "signal": "OpenRouter 등 당일 서비스 · 출력 100만 토큰당 약 0.28달러",
+   "date": "12.24",
+   "src": "fosspost.org",
+   "url": "https://fosspost.org/blog/tencent-releases-hy4-1-flash-open-weight-model-with-1m-token-context/"
+  },
+  {
    "cat": "research",
    "kind": "연구 조직 · 성과",
    "title": "Mistral Discovery: 1달러로 IMO 만점, 과학용 오픈 모델 팀 출범",
@@ -325,6 +381,37 @@
    "date": "12.23",
    "src": "anthropic.com",
    "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+  },
+  {
+   "cat": "research",
+   "kind": "논문",
+   "title": "학습 없이 Claude가 가중치를 직접 쓴 2만 파라미터 미로 풀이기",
+   "summary": "MBZUAI 연구진이 Claude에게 작은 루프 트랜스포머의 가중치를 경사 하강법 없이 손으로 ‘프로그래밍’하게 했더니, 루프 한 번이 최단 경로 탐색 한 단계를 맡는 구조로 30×30 미로를 전부 풀었습니다. 같은 구조를 무작위 초기값에서 학습시키면 0%였고, 하노이의 탑 20개 원반(약 105만 수)과 스도쿠 등 9개 과제에서도 100%를 냈다고 보고합니다.",
+   "metric": {
+    "v": "19,936",
+    "l": "100% 정답 미로 풀이 모델의 가중치 수 (토큰 비용 약 19달러)"
+   },
+   "bars": [
+    [
+     "Claude가 쓴 모델",
+     100
+    ],
+    [
+     "EBR (학습)",
+     94.1
+    ],
+    [
+     "Claude 직접 풀기",
+     26
+    ]
+   ],
+   "barsLabel": "Maze-Hard 정답률(%)",
+   "me": 0,
+   "signal": "AI Weekly·Emergent 등 보도 · 저자 자체 보고 수치",
+   "date": "12.24",
+   "src": "mbzuai-oryx.github.io",
+   "url": "https://mbzuai-oryx.github.io/LoopedWSP/",
+   "image": "https://mbzuai-oryx.github.io/LoopedWSP/figures/social.png?v=3"
   },
   {
    "cat": "research",
@@ -401,51 +488,6 @@
    "url": "https://research.nvidia.com/labs/nemotron/dory2.0/"
   },
   {
-   "cat": "open",
-   "kind": "모델",
-   "title": "INTELLECT-4: 스스로 문맥을 접으며 일하는 284B 오픈 모델",
-   "summary": "Prime Intellect가 DeepSeek-V4-Flash를 바탕으로 후속 학습한 284B(활성 13B) MoE 모델 INTELLECT-4를 가중치와 학습 스택까지 공개했습니다. 파이썬 커널에서 코드로 도구를 부르고 하위 에이전트에 일을 나누며 자기 문맥을 압축하는 ‘재귀 언어 모델’로 학습돼, AutomationBench·APEX-Agents 같은 에이전트 평가에서 비교 대상 중 가장 높았습니다.",
-   "metric": {
-    "v": "64.3",
-    "l": "APEX-Agents 1.1 pass@1"
-   },
-   "bars": [
-    [
-     "AutomationBench",
-     74.5
-    ],
-    [
-     "Terminal-Bench 2.1",
-     81.0
-    ],
-    [
-     "HLE-Diamond",
-     68.3
-    ]
-   ],
-   "barsLabel": "INTELLECT-4 주요 점수",
-   "me": 0,
-   "signal": "HF 일간 논문 상위 · OpenRouter 저가 제공",
-   "date": "12.18",
-   "src": "primeintellect.ai",
-   "url": "https://www.primeintellect.ai/blog/intellect-4",
-   "image": "https://www.primeintellect.ai/blog/intellect-4/cover-v2.jpg?v=c78862cbe20d"
-  },
-  {
-   "cat": "agent",
-   "kind": "논문",
-   "title": "MiniSkydive: 말하는 도중에도 화면을 조작하는 오픈 에이전트",
-   "summary": "난징대 연구진이 음성·화면 인식과 행동 실행을 분리해, 사용자가 말을 끝내기 전에도 컴퓨터를 조작하고 끼어들기에 반응하는 전이중(full-duplex) 에이전트를 추가 학습 없이 구성했습니다. 빠른 GUI 조작(시스템 1)과 필요할 때만 켜는 숙고형 계획(시스템 2)이 같은 문맥을 공유하는 구조입니다.",
-   "metric": {
-    "v": "−18.4%",
-    "l": "OSWorld-Verified 동급 성능에 필요한 단계 수"
-   },
-   "signal": "Hugging Face 12월 23일 일간 논문 상위권",
-   "date": "12.21",
-   "src": "huggingface.co",
-   "url": "https://huggingface.co/papers/2612.35593"
-  },
-  {
    "cat": "research",
    "kind": "연구 · 수학",
    "title": "Google Cogentic: 에이전트 팀이 여섯 분야에서 새 정리 증명",
@@ -458,32 +500,6 @@
    "date": "12.18",
    "src": "research.google",
    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
-  },
-  {
-   "cat": "research",
-   "kind": "벤치마크 · 논문",
-   "title": "ARC-AGI-3D: 추상 목표를 3D 공간에서 수행하기, 사람 88% 대 AI 46%",
-   "summary": "12개 물리 시뮬레이션 3D 장면, 48개 과제를 일반 지시와 추상 지시 두 가지로 내 에이전트가 목표를 스스로 풀어 행동하는지 재는 벤치마크입니다. 의사결정만 떼어 본 트랙에서 가장 잘한 에이전트가 96개 변형 중 44개(45.8%)를 풀어 사람(88.1%)의 절반 수준이었고, 돌발 상황 과제는 240개 중 4개만 해결했습니다.",
-   "metric": {
-    "v": "45.8%",
-    "l": "최고 에이전트 해결률 (사람 88.1%)"
-   },
-   "bars": [
-    [
-     "사람",
-     88.1
-    ],
-    [
-     "최고 에이전트",
-     45.8
-    ]
-   ],
-   "barsLabel": "High-Level 트랙 해결률(%)",
-   "me": 1,
-   "signal": "HF 일간 논문 12.20~21 연속 1~2위",
-   "date": "12.18",
-   "src": "huggingface.co",
-   "url": "https://huggingface.co/papers/2612.28817"
   }
  ]
 }
