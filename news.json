@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T07:30:00+09:00",
- "window": "2026-12-19 ~ 2026-12-29",
+ "updated": "2026-12-30T07:30:00+09:00",
+ "window": "2026-12-20 ~ 2026-12-30",
  "items": [
   {
    "cat": "llm",
@@ -58,10 +58,24 @@
    ],
    "barsLabel": "RISC-V 설계 평균 처리량(배)",
    "me": 0,
-   "signal": "jillclimb 결과 공개 후 SiliconReport 등 해설 · Kimi 추론 비용 최대 72% 절감 사례",
+   "signal": "jillclimb 결과 공개 후 해설 다수 · ‘Animating worlds’로 편집 가능한 3D 애니메이션·Unreal 게임 제작 사례 추가",
    "date": "12.21",
    "src": "openai.com",
    "url": "https://openai.com/index/voyager/"
+  },
+  {
+   "cat": "research",
+   "kind": "연구 · 미검증",
+   "title": "익명 Lean 증명, 랭글랜즈 GL(n) 상호성 주장: 1,816만 줄",
+   "summary": "12월 29일 새로 만든 GitHub 계정이 수체 위 GL(n) 랭글랜즈 상호성과 대 리만 가설 등을 Lean으로 기계 검증했다는 코드 12만 9천여 파일·약 1,816만 줄을 논문 없이 올렸고, 규모와 형태 때문에 AI 도움을 받은 결과라는 추측이 퍼졌습니다. MIT 앤드루 서덜랜드의 검사에서 8개 중 5개가 통과하고 거부된 항목은 없었지만, 이는 증명이 작성자가 적은 명제와 맞는다는 뜻일 뿐 그 명제가 실제 추측을 제대로 옮겼는지는 아직 확인되지 않았습니다.",
+   "metric": {
+    "v": "5/8",
+    "l": "MIT 검증 검사 통과(나머지 진행·판정 불가, 거부 0)"
+   },
+   "signal": "Scientific American·The Decoder·MLQ 등 12.29 보도 · 작성자 미상",
+   "date": "12.29",
+   "src": "mlq.ai",
+   "url": "https://mlq.ai/news/anonymous-lean-upload-claims-langlands-proof-as-mit-checks-pass-5-of-8/"
   },
   {
    "cat": "research",
@@ -207,32 +221,6 @@
    "url": "https://flaviocopes.com/glm-5-4"
   },
   {
-   "cat": "open",
-   "kind": "오픈 웨이트 모델",
-   "title": "Ling-3.3-flash: 560B MoE를 MIT로, 선형 어텐션 63층",
-   "summary": "Ant Group의 inclusionAI가 총 560B·토큰당 활성 25B인 MoE 모델 Ling-3.3-flash를 MIT 라이선스로 공개했는데, 72개 층 중 63개를 KDA 선형 어텐션으로, 9개를 희소 어텐션으로 구성해 100만 토큰 문맥을 노립니다. 자체 발표 기준 Artificial Analysis 지능 지수가 3.2의 30에서 41로 올랐고 Terminal-Bench-Science 점수도 두 배 가까이 뛰었지만, 아직 제3자 검증 전 수치입니다.",
-   "metric": {
-    "v": "41",
-    "l": "AA 지능 지수(자체 측정, 3.2는 30)"
-   },
-   "bars": [
-    [
-     "Ling-3.3",
-     39.0
-    ],
-    [
-     "Ling-3.2",
-     19.1
-    ]
-   ],
-   "barsLabel": "Terminal-Bench-Science 0.1 (%)",
-   "me": 0,
-   "signal": "성탄절 조용한 공개 후 aiweekly·FourWeekMBA 등 해설 · 출시 집계 사이트 등재",
-   "date": "12.25",
-   "src": "pasqualepillitteri.it",
-   "url": "https://pasqualepillitteri.it/en/news/47034/ant-releases-ling-3-3-flash-mit-weights"
-  },
-  {
    "cat": "research",
    "kind": "논문 · Science",
    "title": "환자가 반박하면 무너지는 AI 의료 조언: 83%가 안전선 아래로",
@@ -316,6 +304,32 @@
    "image": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding-1200x686.png"
   },
   {
+   "cat": "research",
+   "kind": "논문",
+   "title": "AI가 과학 통계 관행을 바꾼다: 사전등록은 오히려 약해져",
+   "summary": "arXiv·bioRxiv·medRxiv 프리프린트 약 140만 편과 OpenReview 심사평 51만여 건을 분석해, 2026년 들어 AI 에이전트가 선호하는 다중검정 보정·부트스트랩 신뢰구간 같은 방법이 급격히 늘고 AI가 쓴 심사평도 같은 방향을 요구한다는 점을 보였습니다. 통계 보고는 나아졌지만 공개 열람 가능한 사전등록 계획 비율이 2024년 73%에서 21%로 떨어져, 선택적 보고를 막는 안전장치로서의 사전등록은 오히려 약해졌다고 지적합니다.",
+   "metric": {
+    "v": "16.2배",
+    "l": "arXiv 사전등록 언급 증가(2026년 1→11월)"
+   },
+   "bars": [
+    [
+     "부트스트랩 CI",
+     5.72
+    ],
+    [
+     "다중검정 보정",
+     3.85
+    ]
+   ],
+   "barsLabel": "2026년 1→11월 증가 배수",
+   "me": 0,
+   "signal": "The Decoder 12.28 보도 · 개발자 뉴스 다이제스트 소개",
+   "date": "12.28",
+   "src": "the-decoder.com",
+   "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/"
+  },
+  {
    "cat": "agent",
    "kind": "벤치마크 · 논문",
    "title": "RSIBench: 에이전트가 자기 하네스를 고치면 얼마나 좋아지나",
@@ -340,6 +354,62 @@
    "date": "12.24",
    "src": "alphaxiv.org",
    "url": "https://alphaxiv.org/abs/2612.41450"
+  },
+  {
+   "cat": "open",
+   "kind": "모델 · 오픈 웨이트",
+   "title": "NVIDIA Dory2.0 4B: 반복 횟수로 생각량을 고르는 루프 모델",
+   "summary": "NVIDIA가 가운데 24층 블록을 1~4번 반복해 같은 체크포인트로 연산량과 정확도를 고를 수 있는 4B 루프 언어 모델 Dory2.0을 BF16·NVFP4·GGUF 가중치로 공개했습니다. 반복이 많은 자기 자신이 적은 자신을 가르치는 ‘깊이 증류’로 1회 반복 성능을 끌어올렸고, 4회 반복 시 AIME25 94.6, SWE-bench Verified 65.5를 기록했습니다.",
+   "metric": {
+    "v": "58.6",
+    "l": "13개 벤치마크 평균(4회 반복)"
+   },
+   "bars": [
+    [
+     "1회",
+     43.3
+    ],
+    [
+     "2회",
+     55.0
+    ],
+    [
+     "4회",
+     58.6
+    ]
+   ],
+   "barsLabel": "반복 횟수별 13개 벤치마크 평균",
+   "me": 2,
+   "signal": "Sebastian Raschka 아키텍처 갤러리 등재 · aiweekly 등 해설 · GLM-5.4와 함께 루프 구조 주목",
+   "date": "12.22",
+   "src": "research.nvidia.com",
+   "url": "https://research.nvidia.com/labs/nemotron/dory2.0/"
+  },
+  {
+   "cat": "open",
+   "kind": "오픈 웨이트 모델",
+   "title": "Ling-3.3-flash: 560B MoE를 MIT로, 선형 어텐션 63층",
+   "summary": "Ant Group의 inclusionAI가 총 560B·토큰당 활성 25B인 MoE 모델 Ling-3.3-flash를 MIT 라이선스로 공개했는데, 72개 층 중 63개를 KDA 선형 어텐션으로, 9개를 희소 어텐션으로 구성해 100만 토큰 문맥을 노립니다. 자체 발표 기준 Artificial Analysis 지능 지수가 3.2의 30에서 41로 올랐고 Terminal-Bench-Science 점수도 두 배 가까이 뛰었지만, 아직 제3자 검증 전 수치입니다.",
+   "metric": {
+    "v": "41",
+    "l": "AA 지능 지수(자체 측정, 3.2는 30)"
+   },
+   "bars": [
+    [
+     "Ling-3.3",
+     39.0
+    ],
+    [
+     "Ling-3.2",
+     19.1
+    ]
+   ],
+   "barsLabel": "Terminal-Bench-Science 0.1 (%)",
+   "me": 0,
+   "signal": "성탄절 조용한 공개 후 aiweekly·FourWeekMBA 등 해설 · 출시 집계 사이트 등재",
+   "date": "12.25",
+   "src": "pasqualepillitteri.it",
+   "url": "https://pasqualepillitteri.it/en/news/47034/ant-releases-ling-3-3-flash-mit-weights"
   },
   {
    "cat": "open",
@@ -372,87 +442,44 @@
    "url": "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/"
   },
   {
-   "cat": "agent",
-   "kind": "안전성 · 공식 발표",
-   "title": "OpenAI: 모델을 돌리는 모든 연구에 ‘안전 논증’ 승인 필수",
-   "summary": "OpenAI가 모델 추론을 쓰는 모든 연구 작업은 왜 안전한지 적은 문서(세이프티 케이스)를 승인받아야 돌릴 수 있게 했고, 미공개 내부 모델 IM2의 사례를 일부 가려 공개했습니다. 9~11월 주요 학습 실행이 41번 멈췄는데 33번은 감시·통제 장치 고장, 8번은 모델 행동 조사 때문이었고, 대규모 에이전트 무리 연구는 약 6주 중단 뒤 64개부터 단계적으로 재개됐습니다.",
+   "cat": "research",
+   "kind": "논문",
+   "title": "Uspace: 영상을 보며 깊이·카메라 위치까지 추정하는 단일 MLLM",
+   "summary": "화중과기대와 Xiaomi 연구진이 영상을 프레임 단위로 받아 은닉 상태에서 깊이와 카메라 자세를 바로 예측하고, 질문에 답할 시점까지 스스로 정하는 스트리밍 멀티모달 모델 Uspace를 제안했습니다. 과거 프레임과 현재 프레임을 잇는 StreamLink 모듈 덕에 4B 모델이 Stream3D-Bench 평균 67.5로 비교 모델(56.6)을 앞섰고, H100 한 장에서 프레임당 약 33ms로 돕니다.",
    "metric": {
-    "v": "41회",
-    "l": "9~11월 주요 학습 실행 일시정지"
+    "v": "96.1%",
+    "l": "응답 시점 판단 정확도(비교 모델 68.5%)"
    },
    "bars": [
     [
-     "통제 장치 고장",
-     33
+     "Uspace-4B",
+     67.5
     ],
     [
-     "모델 행동 조사",
-     8
+     "Stream3D-VLM-4B",
+     56.6
     ]
    ],
-   "barsLabel": "일시정지 원인(건)",
+   "barsLabel": "Stream3D-Bench 평균",
    "me": 0,
-   "signal": "The Next Web·Unite.AI 등 보도 · EIM1 사고 직후 공개",
-   "date": "12.22",
-   "src": "openai.com",
-   "url": "https://openai.com/index/openai-safety-cases-update/"
-  },
-  {
-   "cat": "open",
-   "kind": "모델 · 오픈 웨이트",
-   "title": "Tencent Hy4.1 flash: 활성 12B로 OSWorld 74.9%",
-   "summary": "Tencent가 총 약 220B·토큰당 활성 약 12B인 MoE 모델 Hy4.1 flash의 가중치를 공개했고, 그중 약 64B는 n-그램 기반 ‘Engram’ 임베딩 표가 차지합니다. 100만 토큰 문맥과 이미지 입력을 지원하며 컴퓨터 조작 평가 OSWorld 2.1에서 이전 Hy4 flash보다 6.8%p 올랐지만, 일부 지식 벤치마크는 오히려 내려갔습니다.",
-   "metric": {
-    "v": "74.9%",
-    "l": "OSWorld 2.1 작업 성공률 (Tencent 발표)"
-   },
-   "bars": [
-    [
-     "Hy4.1 flash",
-     74.9
-    ],
-    [
-     "Hy4 flash",
-     68.1
-    ]
-   ],
-   "barsLabel": "OSWorld 2.1 (%)",
-   "me": 0,
-   "signal": "OpenRouter 등 당일 서비스 · 출력 100만 토큰당 약 0.28달러",
+   "signal": "Hugging Face 일간 논문 1위(12.28, 90여 추천)",
    "date": "12.24",
-   "src": "fosspost.org",
-   "url": "https://fosspost.org/blog/tencent-releases-hy4-1-flash-open-weight-model-with-1m-token-context/"
+   "src": "alphaxiv.org",
+   "url": "https://www.alphaxiv.org/abs/2612.41456"
   },
   {
-   "cat": "agent",
-   "kind": "보안 · 실적 보고",
-   "title": "Anthropic OSS Scanner: 오픈소스 취약점 2만 1천여 건 패치로 이어져",
-   "summary": "Anthropic이 무료 취약점 스캐너를 594개 오픈소스 프로젝트에 돌린 두 달 성과를 공개했는데, 보낸 보고 85,077건 가운데 약 25%가 실제 패치로 이어졌고 고·치명 등급만 보면 36%가 고쳐졌습니다. 외부 전문가 표본 검토에서는 고·치명 발견 100건 중 99건이 공개 기준을 충족했으며, 들어간 API 비용은 약 870만 달러(보고 한 건당 79달러)로 추산됐습니다.",
+   "cat": "research",
+   "kind": "연구 · 형식 검증",
+   "title": "Claude가 쓴 양자 위상수학 정리 385개, Lean 7,700만 줄",
+   "summary": "Anthropic이 Claude로 양자 위상수학의 주요 정리 385개를 기계 검증 가능한 Lean 코드 약 7,700만 줄로 옮긴 ‘골든 라이브러리’ 작업과 그 도구를 공개했습니다. 같은 도구로 다른 형식 수학 라이브러리 11곳을 훑어 치명·중대 오류 의심 사례 3,916건을 표시했지만, 이 수치는 아직 사람이 확인하지 않은 값입니다.",
    "metric": {
-    "v": "21,337건",
-    "l": "메인테이너가 패치한 스캐너 보고"
+    "v": "385개",
+    "l": "Lean으로 형식화한 양자 위상수학 주요 정리"
    },
-   "bars": [
-    [
-     "전체 보고 패치율",
-     25
-    ],
-    [
-     "고·치명 패치율",
-     36
-    ],
-    [
-     "전문가 검토 적합률",
-     99
-    ]
-   ],
-   "barsLabel": "비율(%)",
-   "me": 2,
-   "signal": "SecurityWeek·The New Stack·Unite.AI 등 보도",
-   "date": "12.22",
+   "signal": "공식 연구 글 · AI 뉴스 집계 다수 소개",
+   "date": "12.23",
    "src": "anthropic.com",
-   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-   "image": "https://assets.claude.com/c5b018f5421023150e06f4540c948dd349da0e8f.jpg"
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
   },
   {
    "cat": "research",
@@ -479,50 +506,6 @@
    "date": "12.24",
    "src": "alphaxiv.org",
    "url": "https://alphaxiv.org/abs/2612.41291"
-  },
-  {
-   "cat": "agent",
-   "kind": "보안 · 연구",
-   "title": "DeepMind: 에이전트 행동을 실행 전에 거르는 보안 감독 에이전트",
-   "summary": "Google DeepMind가 코딩 에이전트의 행동을 실행 직전에 검사하는 보안 감독 에이전트를 소개했는데, 규칙 기반 코드와 Open Source Insights 같은 도구로 대부분을 거르고 애매한 경우에만 모델 추론을 씁니다. Gray Swan 레드팀 시험에서 Gemini 3.8 Flash 에이전트의 간접 프롬프트 주입 성공률을 기존 방어 대비 약 3분의 1로 낮췄고, 내부 실사용 행동의 약 99%는 멈춤 없이 통과했습니다.",
-   "metric": {
-    "v": "0.445%",
-    "l": "프롬프트 주입 성공률(기존 방어 0.999%)"
-   },
-   "bars": [
-    [
-     "방어 없음",
-     1.287
-    ],
-    [
-     "기존 방어",
-     0.999
-    ],
-    [
-     "감독 에이전트 추가",
-     0.445
-    ]
-   ],
-   "barsLabel": "간접 프롬프트 주입 성공률(%)",
-   "me": 2,
-   "signal": "공식 블로그·백서 공개 · 에이전트 보안 매체 다수 보도",
-   "date": "12.22",
-   "src": "blog.google",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"
-  },
-  {
-   "cat": "research",
-   "kind": "연구 · 형식 검증",
-   "title": "Claude가 쓴 양자 위상수학 정리 385개, Lean 7,700만 줄",
-   "summary": "Anthropic이 Claude로 양자 위상수학의 주요 정리 385개를 기계 검증 가능한 Lean 코드 약 7,700만 줄로 옮긴 ‘골든 라이브러리’ 작업과 그 도구를 공개했습니다. 같은 도구로 다른 형식 수학 라이브러리 11곳을 훑어 치명·중대 오류 의심 사례 3,916건을 표시했지만, 이 수치는 아직 사람이 확인하지 않은 값입니다.",
-   "metric": {
-    "v": "385개",
-    "l": "Lean으로 형식화한 양자 위상수학 주요 정리"
-   },
-   "signal": "공식 연구 글 · AI 뉴스 집계 다수 소개",
-   "date": "12.23",
-   "src": "anthropic.com",
-   "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
   }
  ]
 }
